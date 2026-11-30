@@ -58,8 +58,12 @@ function stripTags(value) {
     .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
 }
 
+// 商品名の英字部分(例: "Tシャツ .-- MORI (ブラウン)" → "MORI")。
+// 「.--」より前は商品の種類(Tシャツ、ショルダーバッグ M など)で、英字が混ざるため、「.--」より後ろだけから取る
 function englishKey(name) {
-  return (name.match(/[A-Za-z][A-Za-z0-9'&+\-/ ]*/g) || []).join(" ")
+  const text = String(name || "");
+  const part = text.includes(".--") ? text.split(".--").slice(1).join(" ") : text;
+  return (part.match(/[A-Za-z][A-Za-z0-9'&+\-/ ]*/g) || []).join(" ")
     .replace(/[^A-Za-z0-9]+/g, " ").trim().toUpperCase();
 }
 
