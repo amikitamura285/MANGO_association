@@ -534,3 +534,4 @@ footer {
 .checked-toggle { padding: 10px 16px; border: 1px solid var(--ink); background: var(--white); color: var(--ink); font: 11px 'DM Mono', monospace; cursor: pointer; }
 .checked-toggle:hover { background: var(--ink); color: var(--white); }
 .changed-note { margin: 0; padding: 8px 18px; background: #e8ff67; color: var(--ink); font: 11px/1.5 'DM Mono', monospace; }
+.name-note { display: inline-block; margin: 8px 0 0; padding: 3px 8px; background: #e8ff67; color: var(--ink); font: 11px 'DM Mono', monospace; letter-spacing: .04em; }

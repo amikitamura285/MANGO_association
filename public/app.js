@@ -106,6 +106,7 @@ function renderProductCards(containerSelector, groups, compact, scope = "main") 
       <img class="${small ? "card-image-small" : "card-image"}" src="${product.image || ""}" alt="${escapeHtml(product.name || "MANGO product")}" loading="lazy">
       <div class="card-info">
         <h3 class="card-name">${escapeHtml(product.name || "MANGO")}</h3>
+        ${product.nameNote ? `<p class="name-note">名前違い: ${escapeHtml(product.nameNote)}</p>` : ""}
         <div class="card-number">
           <span>${escapeHtml(product.productNumber || product.baseCode || product.globalCode || "PRODUCT")}</span>
           <span>↗</span>

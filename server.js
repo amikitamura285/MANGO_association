@@ -159,6 +159,37 @@ async function fetchText(url, attempt = 0) {
   }
 }
 
+// 英字名の最後の数字だけが違う商品(IVY と IVY1 など)は、同じ名前のグループにまとめる。
+// 商品の種類(「.--」より前)と、ブランド商品番号の頭の数字も同じものだけを対象にする。
+// グループの名前は数字なしの形にそろえ、そろえる前の名前は nameNote に残す(画面で「名前違い」の印を出すため)
+function canonicalizeNameVariants(products) {
+  const trimDigits = (key) => key.replace(/\s*\d+$/, "");
+  const buckets = new Map();
+  for (const product of products) {
+    if (!product.englishKey) continue;
+    const base = trimDigits(product.englishKey);
+    if (!base) continue;
+    const type = String(product.name || "").split(".--")[0].trim();
+    const key = [type, base, product.brandItemFirstDigit || ""].join("\u0000");
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push(product);
+  }
+  let changed = 0;
+  for (const items of buckets.values()) {
+    const keys = [...new Set(items.map((item) => item.englishKey))];
+    if (keys.length < 2) continue;
+    const base = trimDigits(keys[0]);
+    const canonical = keys.includes(base) ? base : [...keys].sort((a, b) => a.length - b.length)[0];
+    for (const item of items) {
+      if (item.englishKey === canonical) continue;
+      item.nameNote = item.englishKey;
+      item.englishKey = canonical;
+      changed += 1;
+    }
+  }
+  return changed;
+}
+
 // 色違い(同じ商品の別の色)は1つにまとめ、代表の1点だけを残す。
 // 色違いどうしは、お互いを「色違い」として挙げ合うため、挙げられた側をすべて除くと、複数の色がある商品が1つも残らない。
 function representativeProducts(products) {
@@ -597,6 +628,7 @@ async function crawl() {
     }
     await fs.writeFile(VARIATIONS_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), variations }), "utf8");
     const eligibleProducts = representativeProducts(products);
+    console.log(`Name variants merged into groups: ${canonicalizeNameVariants(eligibleProducts)}`);
     const eligibleGroups = new Map();
     for (const product of eligibleProducts) {
       const key = displayGroupKey(product);
@@ -605,7 +637,7 @@ async function crawl() {
     }
     const matchedCandidates = eligibleProducts.filter((product) => {
       const sameNameProducts = eligibleGroups.get(displayGroupKey(product)) || [];
-      const hasSameRelated = product.relatedNames.some((related) => englishKey(related) === product.englishKey);
+      const hasSameRelated = product.relatedNames.some((related) => englishKey(related).replace(/\s*\d+$/, "") === product.englishKey.replace(/\s*\d+$/, ""));
       return sameNameProducts.length > 1 && !hasSameRelated;
     });
     // 同じ名前のグループの中に、日本サイトで同名の関連が付いていない商品が1つでもあれば、そのグループを出す。
