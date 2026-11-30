@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:22:29.751Z",
+  "updatedAt": "2026-11-30T07:50:08.767Z",
   "products": [
     {
       "name": "Wool-blend knitted skirt",
@@ -14113,16 +14113,6 @@
       },
       "relatedGlobal": [
         {
-          "name": "Leather loafer with stitching",
-          "image": "https://media.mango.com/is/image/punto/47011346-99-900?wid=1024",
-          "productNumber": "47011346",
-          "baseCode": "47011346",
-          "globalCode": "47011346",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-loafer-with-stitching/47011346/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043928/"
-        },
-        {
           "name": "Croc-effect leather-look shoulder bag",
           "image": "https://media.mango.com/is/image/punto/47061366-99-900?wid=1024",
           "productNumber": "47061366",
@@ -14227,16 +14217,6 @@
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043229/"
         },
         {
-          "name": "Split-leather tote bag",
-          "image": "https://media.mango.com/is/image/punto/37065856-09-900?wid=1024",
-          "productNumber": "37065856",
-          "baseCode": "37065856",
-          "globalCode": "37065856",
-          "colorId": "09",
-          "url": "https://shop.mango.com/gb/en/p/women/bags/leather-bags/split-leather-tote-bag/37065856/09/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043681/"
-        },
-        {
           "name": "Ankle boots with square toe heel",
           "image": "https://media.mango.com/is/image/punto/47011353-99-900?wid=1024",
           "productNumber": "47011353",
@@ -14326,140 +14306,6 @@
     },
     {
       "main": {
-        "name": "Batwing knit jumper",
-        "image": "https://media.mango.com/is/image/punto/47001483-05-002?wid=1024",
-        "productNumber": "47001483",
-        "baseCode": "47001483",
-        "globalCode": "47001483",
-        "colorId": "05",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/batwing-knit-jumper/47001483/05/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47051437",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37024423",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37059139",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "47051336",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044190/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Thin belt with metal detail",
-          "image": "https://media.mango.com/is/image/punto/37024423-99-900?wid=1024",
-          "productNumber": "37024423",
-          "baseCode": "37024423",
-          "globalCode": "37024423",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/belts/basics/thin-belt-with-metal-detail/37024423/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042608/"
-        },
-        {
-          "name": "Pointed-toe heeled shoe",
-          "image": "https://media.mango.com/is/image/punto/47051336-99-900?wid=1024",
-          "productNumber": "47051336",
-          "baseCode": "47051336",
-          "globalCode": "47051336",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/pointed-toe-heeled-shoe/47051336/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044081/"
-        }
-      ],
-      "baseCode": "47001483",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Animal print asymmetric hem dress",
-        "image": "https://media.mango.com/is/image/punto/47071534-30-002?wid=1024",
-        "productNumber": "47071534",
-        "baseCode": "47071534",
-        "globalCode": "47071534",
-        "colorId": "30",
-        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/animal-print-asymmetric-hem-dress/47071534/30/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37045986",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "47011358",
-            "colorId": "78"
-          },
-          {
-            "productNumber": "37081348",
-            "colorId": "OR"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044189/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "High stiletto heel boot",
-          "image": "https://media.mango.com/is/image/punto/37045986-99-900?wid=1024",
-          "productNumber": "37045986",
-          "baseCode": "37045986",
-          "globalCode": "37045986",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/high-stiletto-heel-boot/37045986/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043520/"
-        }
-      ],
-      "baseCode": "47071534",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Round-neck knitted sweater",
-        "image": "https://media.mango.com/is/image/punto/47001488-84-002?wid=1024",
-        "productNumber": "47001488",
-        "baseCode": "47001488",
-        "globalCode": "47001488",
-        "colorId": "84",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/round-neck-knitted-sweater/47001488/84/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "27055992",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37039145",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "27011212",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044185/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Wool-blend trousers with belt loops",
-          "image": "https://media.mango.com/is/image/punto/37039145-99-900?wid=1024",
-          "productNumber": "37039145",
-          "baseCode": "37039145",
-          "globalCode": "37039145",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/party/wool-blend-trousers-with-belt-loops/37039145/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043724/"
-        }
-      ],
-      "baseCode": "47001488",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Fluid long-sleeved blouse",
         "image": "https://media.mango.com/is/image/punto/47031425-02-002?wid=1024",
         "productNumber": "47031425",
@@ -14497,63 +14343,9 @@
           "colorId": "99",
           "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/short-sleeved-combined-sweater/37044086/99/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042454/"
-        },
-        {
-          "name": "Combined midi-skirt",
-          "image": "https://media.mango.com/is/image/punto/37094080-99-900?wid=1024",
-          "productNumber": "37094080",
-          "baseCode": "37094080",
-          "globalCode": "37094080",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/skirts/knitwear/combined-midi-skirt/37094080/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042353/"
         }
       ],
       "baseCode": "47031425",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Satin lace skirt",
-        "image": "https://media.mango.com/is/image/punto/47061531-05-002?wid=1024",
-        "productNumber": "47061531",
-        "baseCode": "47061531",
-        "globalCode": "47061531",
-        "colorId": "05",
-        "url": "https://shop.mango.com/gb/en/p/women/skirts/midi/satin-lace-skirt/47061531/05/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47031450",
-            "colorId": "30"
-          },
-          {
-            "productNumber": "37077806",
-            "colorId": "05"
-          },
-          {
-            "productNumber": "37086357",
-            "colorId": "08"
-          },
-          {
-            "productNumber": "47051338",
-            "colorId": "92"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044180/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Pointed-toe heeled shoe with metallic detailing",
-          "image": "https://media.mango.com/is/image/punto/47051338-92-900?wid=1024",
-          "productNumber": "47051338",
-          "baseCode": "47051338",
-          "globalCode": "47051338",
-          "colorId": "92",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/pointed-toe-heeled-shoe-with-metallic-detailing/47051338/92/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044078/"
-        }
-      ],
-      "baseCode": "47061531",
       "hasJapanRelations": true
     },
     {
@@ -14635,16 +14427,6 @@
           "colorId": "05",
           "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/blouses/embroidered-semi-sheer-blouse/47091408/05/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043985/"
-        },
-        {
-          "name": "Leather penny loafers",
-          "image": "https://media.mango.com/is/image/punto/47011342-99-900?wid=1024",
-          "productNumber": "47011342",
-          "baseCode": "47011342",
-          "globalCode": "47011342",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-penny-loafers/47011342/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043915/"
         }
       ],
       "baseCode": "47071460",
@@ -14692,46 +14474,6 @@
         }
       ],
       "baseCode": "47041450",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "V-neck knit sweater",
-        "image": "https://media.mango.com/is/image/punto/47051377-70-002?wid=1024",
-        "productNumber": "47051377",
-        "baseCode": "47051377",
-        "globalCode": "47051377",
-        "colorId": "70",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/v-neck-knit-sweater/47051377/70/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37086366",
-            "colorId": "70"
-          },
-          {
-            "productNumber": "47061418",
-            "colorId": "TS"
-          },
-          {
-            "productNumber": "37095148",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044173/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Poplin shirt with pocket",
-          "image": "https://media.mango.com/is/image/punto/37086366-70-900?wid=1024",
-          "productNumber": "37086366",
-          "baseCode": "37086366",
-          "globalCode": "37086366",
-          "colorId": "70",
-          "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/poplin-shirt-with-pocket/37086366/70/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043078/"
-        }
-      ],
-      "baseCode": "47051377",
       "hasJapanRelations": true
     },
     {
@@ -14818,6 +14560,42 @@
         }
       ],
       "baseCode": "47001475",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Lace top",
+        "image": "https://media.mango.com/is/image/punto/47071462-57-002?wid=1024",
+        "productNumber": "47071462",
+        "baseCode": "47071462",
+        "globalCode": "47071462",
+        "colorId": "57",
+        "url": "https://shop.mango.com/gb/en/p/women/tops/party/lace-top/47071462/57/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "47061409",
+            "colorId": "05"
+          },
+          {
+            "productNumber": "47011346",
+            "colorId": "99"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044170/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Leather loafer with stitching",
+          "image": "https://media.mango.com/is/image/punto/47011346-99-900?wid=1024",
+          "productNumber": "47011346",
+          "baseCode": "47011346",
+          "globalCode": "47011346",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-loafer-with-stitching/47011346/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043928/"
+        }
+      ],
+      "baseCode": "47071462",
       "hasJapanRelations": true
     },
     {
@@ -15281,6 +15059,16 @@
           "colorId": "95",
           "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/100-wool-turtleneck-sweater/37006337/95/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043256/"
+        },
+        {
+          "name": "Pointed-toe heeled shoe",
+          "image": "https://media.mango.com/is/image/punto/47051336-99-900?wid=1024",
+          "productNumber": "47051336",
+          "baseCode": "47051336",
+          "globalCode": "47051336",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/pointed-toe-heeled-shoe/47051336/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044081/"
         }
       ],
       "baseCode": "47021458",
@@ -15328,6 +15116,50 @@
         }
       ],
       "baseCode": "47091421",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Metallic knit sleeveless jumper",
+        "image": "https://media.mango.com/is/image/punto/47011456-37-002?wid=1024",
+        "productNumber": "47011456",
+        "baseCode": "47011456",
+        "globalCode": "47011456",
+        "colorId": "37",
+        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/party/metallic-knit-sleeveless-jumper/47011456/37/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37049605",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37039145",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "47011355",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "47001341",
+            "colorId": "32"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044141/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Wool-blend trousers with belt loops",
+          "image": "https://media.mango.com/is/image/punto/37039145-99-900?wid=1024",
+          "productNumber": "37039145",
+          "baseCode": "37039145",
+          "globalCode": "37039145",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/party/wool-blend-trousers-with-belt-loops/37039145/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043724/"
+        }
+      ],
+      "baseCode": "47011456",
       "hasJapanRelations": true
     },
     {
@@ -15482,72 +15314,6 @@
         }
       ],
       "baseCode": "47091453",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Straight-cut crop trousers - Women",
-        "image": "https://media.mango.com/is/image/punto/47051396-56-002?wid=1024",
-        "productNumber": "47051396",
-        "baseCode": "47051396",
-        "globalCode": "47051396",
-        "colorId": "56",
-        "url": "https://shop.mango.com/gb/en/p/women/trousers/plus-sizes/straight-cut-crop-trousers/47051396/56/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47011368",
-            "colorId": "70"
-          },
-          {
-            "productNumber": "27081208",
-            "colorId": "32"
-          },
-          {
-            "productNumber": "47011355",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37075867",
-            "colorId": "08"
-          },
-          {
-            "productNumber": "37027775",
-            "colorId": "11"
-          },
-          {
-            "productNumber": "47031339",
-            "colorId": "32"
-          },
-          {
-            "productNumber": "37026353",
-            "colorId": "70"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044131/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Asymmetrical heeled shoes",
-          "image": "https://media.mango.com/is/image/punto/27081208-32-900?wid=1024",
-          "productNumber": "27081208",
-          "baseCode": "27081208",
-          "globalCode": "27081208",
-          "colorId": "32",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/asymmetrical-heeled-shoes/27081208/32/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW039378/"
-        },
-        {
-          "name": "Round-neck knitted sweater",
-          "image": "https://media.mango.com/is/image/punto/37027775-11-900?wid=1024",
-          "productNumber": "37027775",
-          "baseCode": "37027775",
-          "globalCode": "37027775",
-          "colorId": "11",
-          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/round-neck-knitted-sweater/37027775/11/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043516/"
-        }
-      ],
-      "baseCode": "47051396",
       "hasJapanRelations": true
     },
     {
@@ -15890,6 +15656,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044087/"
       },
       "relatedGlobal": [
+        {
+          "name": "Leather penny loafers",
+          "image": "https://media.mango.com/is/image/punto/47011342-99-900?wid=1024",
+          "productNumber": "47011342",
+          "baseCode": "47011342",
+          "globalCode": "47011342",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-penny-loafers/47011342/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043915/"
+        },
         {
           "name": "Manteco wool coat with funnel neck",
           "image": "https://media.mango.com/is/image/punto/37017808-06-900?wid=1024",
@@ -16457,6 +16233,16 @@
           "colorId": "96",
           "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/100-wool-round-neck-sweater/47011368/96/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044071/"
+        },
+        {
+          "name": "Round-neck knitted sweater",
+          "image": "https://media.mango.com/is/image/punto/37027775-11-900?wid=1024",
+          "productNumber": "37027775",
+          "baseCode": "37027775",
+          "globalCode": "37027775",
+          "colorId": "11",
+          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/round-neck-knitted-sweater/37027775/11/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043516/"
         }
       ],
       "baseCode": "47001359",
@@ -17646,6 +17432,46 @@
         }
       ],
       "baseCode": "37097784",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Split-leather tote bag",
+        "image": "https://media.mango.com/is/image/punto/37065856-09-052?wid=1024",
+        "productNumber": "37065856",
+        "baseCode": "37065856",
+        "globalCode": "37065856",
+        "colorId": "09",
+        "url": "https://shop.mango.com/gb/en/p/women/bags/leather-bags/split-leather-tote-bag/37065856/09/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37006338",
+            "colorId": "35"
+          },
+          {
+            "productNumber": "37017818",
+            "colorId": "TN"
+          },
+          {
+            "productNumber": "37022908",
+            "colorId": "32"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043681/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Slim-fit high-waist jeans",
+          "image": "https://media.mango.com/is/image/punto/37017818-TN-900?wid=1024",
+          "productNumber": "37017818",
+          "baseCode": "37017818",
+          "globalCode": "37017818",
+          "colorId": "TN",
+          "url": "https://shop.mango.com/gb/en/p/women/jeans/skinny--slim/slim-fit-high-waist-jeans/37017818/TN/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043358/"
+        }
+      ],
+      "baseCode": "37065856",
       "hasJapanRelations": true
     },
     {
@@ -21674,6 +21500,50 @@
         }
       ],
       "baseCode": "37064441",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Leather ballerina flats with buckle",
+        "image": "https://media.mango.com/is/image/punto/37064088-32-016?wid=1024",
+        "productNumber": "37064088",
+        "baseCode": "37064088",
+        "globalCode": "37064088",
+        "colorId": "32",
+        "url": "https://shop.mango.com/gb/en/p/women/shoes/ballet-flats/leather-ballerina-flats-with-buckle/37064088/32/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37044086",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37094080",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37083316",
+            "colorId": "10"
+          },
+          {
+            "productNumber": "37014446",
+            "colorId": "OR"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042323/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Combined midi-skirt",
+          "image": "https://media.mango.com/is/image/punto/37094080-99-900?wid=1024",
+          "productNumber": "37094080",
+          "baseCode": "37094080",
+          "globalCode": "37094080",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/skirts/knitwear/combined-midi-skirt/37094080/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042353/"
+        }
+      ],
+      "baseCode": "37064088",
       "hasJapanRelations": true
     },
     {
