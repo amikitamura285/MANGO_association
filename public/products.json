@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:24:13.722Z",
+  "updatedAt": "2026-11-30T01:18:23.331Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -456,30 +456,6 @@
       "relatedNames": []
     },
     {
-      "name": "ニット帽 .-- AVA （パステルブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW039590_1_l.jpg",
-      "productNumber": "MA1658DW039590",
-      "brandItemNumber": "27081195 7 色 パステルブラウン（7）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW039590/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "AVA",
-      "relatedNames": []
-    },
-    {
-      "name": "ピアス .-- AVA （ゴールド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW041131_1_l.jpg",
-      "productNumber": "MA1658DW041131",
-      "brandItemNumber": "27027792 OR 色 ゴールド（OR）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW041131/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "AVA",
-      "relatedNames": []
-    },
-    {
       "name": "パンツ .-- MONA （オープンブルー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW039597_1_l.jpg",
       "productNumber": "MA1658EW039597",
@@ -790,21 +766,6 @@
       "relatedNames": [
         "ジーンズ .-- LIA （オープンブルー）",
         "カーディガン .-- MINA （ミディアムブルー）"
-      ]
-    },
-    {
-      "name": "カーディガン .-- MINA （ミディアムブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040273_1_l.jpg",
-      "productNumber": "MA1658EW040273",
-      "brandItemNumber": "27034099 52 色 ミディアムブルー（52）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040273/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "MINA",
-      "relatedNames": [
-        "ジーンズ .-- LIA （オープンブルー）",
-        "トップス .-- MINA （ミディアムブルー）"
       ]
     },
     {
@@ -1168,30 +1129,6 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "KANSAS",
-      "relatedNames": []
-    },
-    {
-      "name": "パンツ .-- BANGKOK （ピンク）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040305_1_l.jpg",
-      "productNumber": "MA1658EW040305",
-      "brandItemNumber": "27004449 85 色 ピンク（85）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040305/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BANGKOK",
-      "relatedNames": []
-    },
-    {
-      "name": "ロングスカート .-- BANGKOK （ダークブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040952_1_l.jpg",
-      "productNumber": "MA1658EW040952",
-      "brandItemNumber": "27098646 32 色 ダークブラウン（32）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040952/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BANGKOK",
       "relatedNames": []
     },
     {
@@ -1637,33 +1574,6 @@
       "relatedNames": []
     },
     {
-      "name": "パンツ .-- MALTA （ナチュラルホワイト）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040805_1_l.jpg",
-      "productNumber": "MA1658EW040805",
-      "brandItemNumber": "27017163 5 色 ナチュラルホワイト（5）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040805/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "MALTA",
-      "relatedNames": [
-        "サンダル .-- VAMP （グレー）",
-        "ジャケット .-- JACK （カーキ）"
-      ]
-    },
-    {
-      "name": "ブレザー .-- MALTA （ネイビーブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040996_1_l.jpg",
-      "productNumber": "MA1658EW040996",
-      "brandItemNumber": "27057158 56 色 ネイビーブルー（56）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040996/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "MALTA",
-      "relatedNames": []
-    },
-    {
       "name": "シャツ .-- LINO （ナチュラルホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040865_1_l.jpg",
       "productNumber": "MA1658EW040865",
@@ -1883,6 +1793,30 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "GALA",
+      "relatedNames": []
+    },
+    {
+      "name": "ピアス .-- AVA （ゴールド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW041131_1_l.jpg",
+      "productNumber": "MA1658DW041131",
+      "brandItemNumber": "27027792 OR 色 ゴールド（OR）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW041131/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "AVA",
+      "relatedNames": []
+    },
+    {
+      "name": "バラクラバ .-- AVA （ミディアムグレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW041371_1_l.jpg",
+      "productNumber": "MA1658DW041371",
+      "brandItemNumber": "27081195 94 色 ミディアムグレー（94）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW041371/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "AVA",
       "relatedNames": []
     },
     {
@@ -5037,32 +4971,6 @@
         "コート .-- PARDAL （グレー）",
         "ジャケット.-- CELIA （ブラウン）"
       ]
-    },
-    {
-      "name": "ジャケット .-- BELT （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043065_1_l.jpg",
-      "productNumber": "MA1658EW043065",
-      "brandItemNumber": "37086000 99 色 ブラック（99）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043065/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BELT",
-      "relatedNames": [
-        "ロングブーツ .-- LORI （ブラック）"
-      ]
-    },
-    {
-      "name": "コート .-- BELT （ミディアムブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043365_1_l.jpg",
-      "productNumber": "MA1658EW043365",
-      "brandItemNumber": "37077115 35 色 ミディアムブラウン（35）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043365/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BELT",
-      "relatedNames": []
     },
     {
       "name": "ジーンズ .-- ARUBA （オープンブルー）",
@@ -8332,5 +8240,5 @@
     "MA1658EW044170",
     "MA1658DW044094"
   ],
-  "scanned": 4253
+  "scanned": 4212
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:24:18.635Z",
+  "updatedAt": "2026-11-30T01:18:28.429Z",
   "products": [
     {
       "name": "Wool-blend knitted skirt",
@@ -17129,46 +17129,6 @@
     },
     {
       "main": {
-        "name": "Printed straight jeans",
-        "image": "https://media.mango.com/is/image/punto/37068285-TG-002?wid=1024",
-        "productNumber": "37068285",
-        "baseCode": "37068285",
-        "globalCode": "37068285",
-        "colorId": "TG",
-        "url": "https://shop.mango.com/gb/en/p/women/jeans/straight/printed-straight-jeans/37068285/TG/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37016016",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37001355",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37036349",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043826/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Boat-neck fitted t-shirt",
-          "image": "https://media.mango.com/is/image/punto/37016016-99-900?wid=1024",
-          "productNumber": "37016016",
-          "baseCode": "37016016",
-          "globalCode": "37016016",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/t-shirts/basics/boat-neck-fitted-t-shirt/37016016/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042909/"
-        }
-      ],
-      "baseCode": "37068285",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Straight-fit pleated trousers",
         "image": "https://media.mango.com/is/image/punto/37058641-02-002?wid=1024",
         "productNumber": "37058641",
@@ -17629,6 +17589,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043778/"
       },
       "relatedGlobal": [
+        {
+          "name": "Straight-fit double-breasted suit jacket",
+          "image": "https://media.mango.com/is/image/punto/37097912-30-900?wid=1024",
+          "productNumber": "37097912",
+          "baseCode": "37097912",
+          "globalCode": "37097912",
+          "colorId": "30",
+          "url": "https://shop.mango.com/gb/en/p/women/blazers/fitted/straight-fit-double-breasted-suit-jacket/37097912/30/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043643/"
+        },
         {
           "name": "Heeled leather shoes",
           "image": "https://media.mango.com/is/image/punto/37085842-99-900?wid=1024",
