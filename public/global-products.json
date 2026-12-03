@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:41:29.079Z",
+  "updatedAt": "2026-12-03T20:10:29.748Z",
   "products": [
     {
       "name": "Oversized faux fur collar jacket",
@@ -14192,16 +14192,6 @@
       },
       "relatedGlobal": [
         {
-          "name": "Pinstripe suit blazer",
-          "image": "https://media.mango.com/is/image/punto/47091446-76-900?wid=1024",
-          "productNumber": "47091446",
-          "baseCode": "47091446",
-          "globalCode": "47091446",
-          "colorId": "76",
-          "url": "https://shop.mango.com/gb/en/p/women/blazers/pinstripe-suit-blazer/47091446/76/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044250/"
-        },
-        {
           "name": "Leather pointed ankle boots",
           "image": "https://media.mango.com/is/image/punto/37057127-99-900?wid=1024",
           "productNumber": "37057127",
@@ -14331,42 +14321,6 @@
         }
       ],
       "baseCode": "47041463",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Double-breasted pinstripe blazer",
-        "image": "https://media.mango.com/is/image/punto/47051543-56-002?wid=1024",
-        "productNumber": "47051543",
-        "baseCode": "47051543",
-        "globalCode": "47051543",
-        "colorId": "56",
-        "url": "https://shop.mango.com/gb/en/p/women/blazers/plus-sizes/double-breasted-pinstripe-blazer/47051543/56/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47031544",
-            "colorId": "56"
-          },
-          {
-            "productNumber": "47011450",
-            "colorId": "05"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044272/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Pinstripe suit trousers",
-          "image": "https://media.mango.com/is/image/punto/47031544-56-900?wid=1024",
-          "productNumber": "47031544",
-          "baseCode": "47031544",
-          "globalCode": "47031544",
-          "colorId": "56",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/plus-sizes/pinstripe-suit-trousers/47031544/56/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044252/"
-        }
-      ],
-      "baseCode": "47051543",
       "hasJapanRelations": true
     },
     {
@@ -14979,16 +14933,6 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044224/"
       },
       "relatedGlobal": [
-        {
-          "name": "Ribbed t-shirt with perkins neck",
-          "image": "https://media.mango.com/is/image/punto/47071401-96-900?wid=1024",
-          "productNumber": "47071401",
-          "baseCode": "47071401",
-          "globalCode": "47071401",
-          "colorId": "96",
-          "url": "https://shop.mango.com/gb/en/p/women/t-shirts/basics/ribbed-t-shirt-with-perkins-neck/47071401/96/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044208/"
-        },
         {
           "name": "Kitten heel pointed toe shoe",
           "image": "https://media.mango.com/is/image/punto/37084429-32-900?wid=1024",
@@ -18300,6 +18244,16 @@
           "colorId": "01",
           "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/slim-fit-poplin-shirt/37084067/01/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042723/"
+        },
+        {
+          "name": "Balloon seam jeans",
+          "image": "https://media.mango.com/is/image/punto/37015882-TO-900?wid=1024",
+          "productNumber": "37015882",
+          "baseCode": "37015882",
+          "globalCode": "37015882",
+          "colorId": "TO",
+          "url": "https://shop.mango.com/gb/en/p/women/jeans/balloon/balloon-seam-jeans/37015882/TO/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043270/"
         },
         {
           "name": "Oval shoulder bag",

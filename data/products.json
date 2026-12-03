@@ -1,330 +1,6 @@
 {
-  "updatedAt": "2026-12-02T15:39:07.917Z",
+  "updatedAt": "2026-12-03T20:10:24.727Z",
   "products": [
-    {
-      "name": "ジャケット .-- ORVYN",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044229_1_l.jpg",
-      "productNumber": "MA1658EW044229",
-      "brandItemNumber": "47021459 6 色 パステルグレー（6）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044229/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "ORVYN",
-      "relatedNames": []
-    },
-    {
-      "name": "ジャケット .-- ORVYN （グレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043983_1_l.jpg",
-      "productNumber": "MA1658EW043983",
-      "brandItemNumber": "47041458 92 色 グレー（92）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043983/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "ORVYN",
-      "relatedNames": []
-    },
-    {
-      "name": "スカーフ .-- DOTS4",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044249_1_l.jpg",
-      "productNumber": "MA1658DW044249",
-      "brandItemNumber": "47031463 30 色 ブラウン（30）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044249/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "DOTS4",
-      "relatedNames": []
-    },
-    {
-      "name": "折り畳み傘 .-- DOTS4 （ダークレッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044145_1_l.jpg",
-      "productNumber": "MA1658DW044145",
-      "brandItemNumber": "47071353 78 色 ダークレッド（78）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044145/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "DOTS4",
-      "relatedNames": []
-    },
-    {
-      "name": "パンツ .-- IRISE",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044252_1_l.jpg",
-      "productNumber": "MA1658EW044252",
-      "brandItemNumber": "47031544 56 色 ネイビーブルー（56）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044252/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "IRISE",
-      "relatedNames": []
-    },
-    {
-      "name": "ブレザー .-- IRISE",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044272_1_l.jpg",
-      "productNumber": "MA1658EW044272",
-      "brandItemNumber": "47051543 56 色 ネイビーブルー（56）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044272/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "IRISE",
-      "relatedNames": []
-    },
-    {
-      "name": "カーディガン .-- LUCCAV",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044231_1_l.jpg",
-      "productNumber": "MA1658EW044231",
-      "brandItemNumber": "47041444 55 色 インクブルー（55）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044231/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "LUCCAV",
-      "relatedNames": []
-    },
-    {
-      "name": "セーター .-- LUCCAV （グリーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043939_1_l.jpg",
-      "productNumber": "MA1658EW043939",
-      "brandItemNumber": "47011454 43 色 グリーン（43）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043939/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "LUCCAV",
-      "relatedNames": []
-    },
-    {
-      "name": "コート .-- SUECIA",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044236_1_l.jpg",
-      "productNumber": "MA1658EW044236",
-      "brandItemNumber": "47041492 30 色 ブラウン（30）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044236/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "SUECIA",
-      "relatedNames": []
-    },
-    {
-      "name": "コート .-- SUECIA （グレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043930_1_l.jpg",
-      "productNumber": "MA1658EW043930",
-      "brandItemNumber": "47091491 92 色 グレー（92）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043930/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "SUECIA",
-      "relatedNames": []
-    },
-    {
-      "name": "パンツ .-- MICHI",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044224_1_l.jpg",
-      "productNumber": "MA1658EW044224",
-      "brandItemNumber": "47051401 96 色 ダークグレー（96）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044224/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "MICHI",
-      "relatedNames": []
-    },
-    {
-      "name": "Tシャツ .-- MICHI",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044208_1_l.jpg",
-      "productNumber": "MA1658EW044208",
-      "brandItemNumber": "47071401 96 色 ダークグレー（96）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044208/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "MICHI",
-      "relatedNames": []
-    },
-    {
-      "name": "カーディガン .-- TRISTAN",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044240_1_l.jpg",
-      "productNumber": "MA1658EW044240",
-      "brandItemNumber": "47051450 56 色 ネイビーブルー（56）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044240/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "TRISTAN",
-      "relatedNames": []
-    },
-    {
-      "name": "パンツ .-- TRISTAN （ネイビーブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044136_1_l.jpg",
-      "productNumber": "MA1658EW044136",
-      "brandItemNumber": "47091425 56 色 ネイビーブルー（56）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044136/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "TRISTAN",
-      "relatedNames": []
-    },
-    {
-      "name": "ジーンズ .-- BET",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044280_1_l.jpg",
-      "productNumber": "MA1658EW044280",
-      "brandItemNumber": "47061418 TS 色 オープンブルー（TS）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044280/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BET",
-      "relatedNames": []
-    },
-    {
-      "name": "ジーンズ .-- BET （オープングレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044128_1_l.jpg",
-      "productNumber": "MA1658EW044128",
-      "brandItemNumber": "47021341 TN 色 オープングレー（TN）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044128/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BET",
-      "relatedNames": []
-    },
-    {
-      "name": "パンツ .-- PICIS",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044245_1_l.jpg",
-      "productNumber": "MA1658EW044245",
-      "brandItemNumber": "47061499 99 色 ブラック（99）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044245/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "PICIS",
-      "relatedNames": []
-    },
-    {
-      "name": "シャツ .-- PICIS",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044126_1_l.jpg",
-      "productNumber": "MA1658EW044126",
-      "brandItemNumber": "47081533 99 色 ブラック（99）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044126/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "PICIS",
-      "relatedNames": []
-    },
-    {
-      "name": "スカート .-- INSBRUCK",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044271_1_l.jpg",
-      "productNumber": "MA1658EW044271",
-      "brandItemNumber": "47071457 76 色 ダークレッド（76）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044271/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "INSBRUCK",
-      "relatedNames": []
-    },
-    {
-      "name": "パンツ .-- INSBRUCK",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044276_1_l.jpg",
-      "productNumber": "MA1658EW044276",
-      "brandItemNumber": "47081447 76 色 ダークレッド（76）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044276/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "INSBRUCK",
-      "relatedNames": []
-    },
-    {
-      "name": "ブレザー .-- INSBRUCK",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044250_1_l.jpg",
-      "productNumber": "MA1658EW044250",
-      "brandItemNumber": "47091446 76 色 ダークレッド（76）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044250/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "INSBRUCK",
-      "relatedNames": []
-    },
-    {
-      "name": "レザーベルト .-- TADEO",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044202_1_l.jpg",
-      "productNumber": "MA1658EW044202",
-      "brandItemNumber": "47091336 99 色 ブラック（99）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044202/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "TADEO",
-      "relatedNames": []
-    },
-    {
-      "name": "レザーハンドバッグ .-- TADEO （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658AW043934_1_l.jpg",
-      "productNumber": "MA1658AW043934",
-      "brandItemNumber": "47091375 99 色 ブラック（99）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043934/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "TADEO",
-      "relatedNames": []
-    },
-    {
-      "name": "シャツ .-- SOFIA",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044152_1_l.jpg",
-      "productNumber": "MA1658EW044152",
-      "brandItemNumber": "47091421 85 色 ピンク（85）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044152/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "SOFIA",
-      "relatedNames": []
-    },
-    {
-      "name": "ピアス .-- SOFIA （ゴールド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044094_1_l.jpg",
-      "productNumber": "MA1658DW044094",
-      "brandItemNumber": "47061534 OR 色 ゴールド（OR）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044094/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "SOFIA",
-      "relatedNames": []
-    },
-    {
-      "name": "ピアス .-- CANDELA",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044230_1_l.jpg",
-      "productNumber": "MA1658DW044230",
-      "brandItemNumber": "47091540 OR 色 ゴールド（OR）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044230/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "CANDELA",
-      "relatedNames": []
-    },
-    {
-      "name": "パンプス .-- CANDELA （グレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW044005_1_l.jpg",
-      "productNumber": "MA1658BW044005",
-      "brandItemNumber": "47021350 92 色 グレー（92）",
-      "brandItemFirstDigit": "4",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044005/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "CANDELA",
-      "relatedNames": []
-    },
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW037258_1_l.jpg",
@@ -942,12 +618,12 @@
       "relatedNames": []
     },
     {
-      "name": "ジーンズ .-- NIKI （ライトベージュ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041505_1_l.jpg",
-      "productNumber": "MA1658EW041505",
-      "brandItemNumber": "27024100 10 色 ライトベージュ（10）",
+      "name": "ジーンズ .-- NIKI （オープンブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040732_1_l.jpg",
+      "productNumber": "MA1658EW040732",
+      "brandItemNumber": "27064098 TO 色 オープンブルー（TO）",
       "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041505/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040732/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "NIKI",
@@ -1939,6 +1615,20 @@
       "relatedNames": []
     },
     {
+      "name": "ジーンズ .-- BELLE （オープンブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041152_1_l.jpg",
+      "productNumber": "MA1658EW041152",
+      "brandItemNumber": "27087148 TM 色 オープンブルー（TM）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041152/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "BELLE",
+      "relatedNames": [
+        "ブラウス .-- BELLE （オープンブルー）"
+      ]
+    },
+    {
       "name": "パンツ .-- MOJITO （ミディアムイエロー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040782_1_l.jpg",
       "productNumber": "MA1658EW040782",
@@ -2287,30 +1977,6 @@
       "relatedNames": [
         "トップス .-- MARTIN （ブラウン）"
       ]
-    },
-    {
-      "name": "パンツ .-- LENA （ダークブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041211_1_l.jpg",
-      "productNumber": "MA1658EW041211",
-      "brandItemNumber": "27056751 32 色 ダークブラウン（32）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041211/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "LENA",
-      "relatedNames": []
-    },
-    {
-      "name": "ロングワンピース .-- LENA （ホワイト）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041345_1_l.jpg",
-      "productNumber": "MA1658EW041345",
-      "brandItemNumber": "27019076 1 色 ホワイト（1）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041345/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "LENA",
-      "relatedNames": []
     },
     {
       "name": "ブレザー .-- NEWYORK （ナチュラルホワイト）",
@@ -5400,6 +5066,30 @@
       ]
     },
     {
+      "name": "ワンピース .-- ALEGRA （レッド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042960_1_l.jpg",
+      "productNumber": "MA1658EW042960",
+      "brandItemNumber": "37055875 70 色 レッド（70）",
+      "brandItemFirstDigit": "3",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042960/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "ALEGRA",
+      "relatedNames": []
+    },
+    {
+      "name": "ドレス .-- ALEGRA （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043646_1_l.jpg",
+      "productNumber": "MA1658EW043646",
+      "brandItemNumber": "37067783 30 色 ブラウン（30）",
+      "brandItemFirstDigit": "3",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043646/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "ALEGRA",
+      "relatedNames": []
+    },
+    {
       "name": "ブレザー .-- PENCIL （ネイビーブルー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042973_1_l.jpg",
       "productNumber": "MA1658EW042973",
@@ -6120,6 +5810,18 @@
       "relatedNames": [
         "ジャケット .-- SOUFFLE （グレー）"
       ]
+    },
+    {
+      "name": "ジーンズ .--SIMONE （オープンブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043270_1_l.jpg",
+      "productNumber": "MA1658EW043270",
+      "brandItemNumber": "37015882 TO 色 オープンブルー（TO）",
+      "brandItemFirstDigit": "3",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043270/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SIMONE",
+      "relatedNames": []
     },
     {
       "name": "ネックレス .-- SIMONE （ゴールド）",
@@ -6851,6 +6553,30 @@
       ]
     },
     {
+      "name": "コート .-- SUECIA （グレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043930_1_l.jpg",
+      "productNumber": "MA1658EW043930",
+      "brandItemNumber": "47091491 92 色 グレー（92）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043930/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SUECIA",
+      "relatedNames": []
+    },
+    {
+      "name": "コート .-- SUECIA （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044236_1_l.jpg",
+      "productNumber": "MA1658EW044236",
+      "brandItemNumber": "47041492 30 色 ブラウン（30）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044236/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SUECIA",
+      "relatedNames": []
+    },
+    {
       "name": "ジーンズ .-- MATILDA （オープンブルー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043938_1_l.jpg",
       "productNumber": "MA1658EW043938",
@@ -6875,6 +6601,30 @@
       "relatedNames": []
     },
     {
+      "name": "セーター .-- LUCCAV （グリーン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043939_1_l.jpg",
+      "productNumber": "MA1658EW043939",
+      "brandItemNumber": "47011454 43 色 グリーン（43）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043939/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "LUCCAV",
+      "relatedNames": []
+    },
+    {
+      "name": "カーディガン .-- LUCCAV （インクブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044231_1_l.jpg",
+      "productNumber": "MA1658EW044231",
+      "brandItemNumber": "47041444 55 色 インクブルー（55）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044231/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "LUCCAV",
+      "relatedNames": []
+    },
+    {
       "name": "パンツ .-- KLUSI （ブラック）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043977_1_l.jpg",
       "productNumber": "MA1658EW043977",
@@ -6896,6 +6646,78 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "KLUSI",
+      "relatedNames": []
+    },
+    {
+      "name": "パンプス .-- CANDELA （グレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW044005_1_l.jpg",
+      "productNumber": "MA1658BW044005",
+      "brandItemNumber": "47021350 92 色 グレー（92）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044005/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "CANDELA",
+      "relatedNames": []
+    },
+    {
+      "name": "ピアス .-- CANDELA （ゴールド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044230_1_l.jpg",
+      "productNumber": "MA1658DW044230",
+      "brandItemNumber": "47091540 OR 色 ゴールド（OR）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044230/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "CANDELA",
+      "relatedNames": []
+    },
+    {
+      "name": "ピアス .-- SOFIA （ゴールド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044094_1_l.jpg",
+      "productNumber": "MA1658DW044094",
+      "brandItemNumber": "47061534 OR 色 ゴールド（OR）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044094/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SOFIA",
+      "relatedNames": []
+    },
+    {
+      "name": "シャツ .-- SOFIA （ピンク）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044152_1_l.jpg",
+      "productNumber": "MA1658EW044152",
+      "brandItemNumber": "47091421 85 色 ピンク（85）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044152/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SOFIA",
+      "relatedNames": []
+    },
+    {
+      "name": "ジーンズ .-- BET （オープングレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044128_1_l.jpg",
+      "productNumber": "MA1658EW044128",
+      "brandItemNumber": "47021341 TN 色 オープングレー（TN）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044128/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "BET",
+      "relatedNames": []
+    },
+    {
+      "name": "ジーンズ .-- BET （オープンブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044280_1_l.jpg",
+      "productNumber": "MA1658EW044280",
+      "brandItemNumber": "47061418 TS 色 オープンブルー（TS）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044280/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "BET",
       "relatedNames": []
     },
     {
@@ -6937,6 +6759,30 @@
       ]
     },
     {
+      "name": "折り畳み傘 .-- DOTS4 （ダークレッド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044145_1_l.jpg",
+      "productNumber": "MA1658DW044145",
+      "brandItemNumber": "47071353 78 色 ダークレッド（78）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044145/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "DOTS4",
+      "relatedNames": []
+    },
+    {
+      "name": "スカーフ .-- DOTS4 （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044249_1_l.jpg",
+      "productNumber": "MA1658DW044249",
+      "brandItemNumber": "47031463 30 色 ブラウン（30）",
+      "brandItemFirstDigit": "4",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044249/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "DOTS4",
+      "relatedNames": []
+    },
+    {
       "name": "ハンドバッグ .-- BIBIANA （ミディアムブラウン）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658AW044177_1_l.jpg",
       "productNumber": "MA1658AW044177",
@@ -6963,130 +6809,14 @@
   ],
   "groups": [
     {
-      "englishKey": "ORVYN",
-      "main": {
-        "name": "ジャケット .-- ORVYN",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044229_1_l.jpg",
-        "productNumber": "MA1658EW044229",
-        "brandItemNumber": "47021459 6 色 パステルグレー（6）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044229/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "ORVYN",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "ジャケット .-- ORVYN （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043983_1_l.jpg",
-          "productNumber": "MA1658EW043983",
-          "brandItemNumber": "47041458 92 色 グレー（92）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043983/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "ORVYN",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "DOTS4",
-      "main": {
-        "name": "スカーフ .-- DOTS4",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044249_1_l.jpg",
-        "productNumber": "MA1658DW044249",
-        "brandItemNumber": "47031463 30 色 ブラウン（30）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044249/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "DOTS4",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "折り畳み傘 .-- DOTS4 （ダークレッド）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044145_1_l.jpg",
-          "productNumber": "MA1658DW044145",
-          "brandItemNumber": "47071353 78 色 ダークレッド（78）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044145/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "DOTS4",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "IRISE",
-      "main": {
-        "name": "パンツ .-- IRISE",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044252_1_l.jpg",
-        "productNumber": "MA1658EW044252",
-        "brandItemNumber": "47031544 56 色 ネイビーブルー（56）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044252/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "IRISE",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "ブレザー .-- IRISE",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044272_1_l.jpg",
-          "productNumber": "MA1658EW044272",
-          "brandItemNumber": "47051543 56 色 ネイビーブルー（56）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044272/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "IRISE",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "LUCCAV",
-      "main": {
-        "name": "カーディガン .-- LUCCAV",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044231_1_l.jpg",
-        "productNumber": "MA1658EW044231",
-        "brandItemNumber": "47041444 55 色 インクブルー（55）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044231/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "LUCCAV",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "セーター .-- LUCCAV （グリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043939_1_l.jpg",
-          "productNumber": "MA1658EW043939",
-          "brandItemNumber": "47011454 43 色 グリーン（43）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043939/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "LUCCAV",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
       "englishKey": "SUECIA",
       "main": {
-        "name": "コート .-- SUECIA",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044236_1_l.jpg",
-        "productNumber": "MA1658EW044236",
-        "brandItemNumber": "47041492 30 色 ブラウン（30）",
+        "name": "コート .-- SUECIA （グレー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043930_1_l.jpg",
+        "productNumber": "MA1658EW043930",
+        "brandItemNumber": "47091491 92 色 グレー（92）",
         "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044236/",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043930/",
         "brandCode": "MA1658",
         "brandName": "MANGO",
         "englishKey": "SUECIA",
@@ -7094,12 +6824,12 @@
       },
       "related": [
         {
-          "name": "コート .-- SUECIA （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043930_1_l.jpg",
-          "productNumber": "MA1658EW043930",
-          "brandItemNumber": "47091491 92 色 グレー（92）",
+          "name": "コート .-- SUECIA （ブラウン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044236_1_l.jpg",
+          "productNumber": "MA1658EW044236",
+          "brandItemNumber": "47041492 30 色 ブラウン（30）",
           "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043930/",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044236/",
           "brandCode": "MA1658",
           "brandName": "MANGO",
           "englishKey": "SUECIA",
@@ -7108,187 +6838,30 @@
       ]
     },
     {
-      "englishKey": "MICHI",
+      "englishKey": "LUCCAV",
       "main": {
-        "name": "パンツ .-- MICHI",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044224_1_l.jpg",
-        "productNumber": "MA1658EW044224",
-        "brandItemNumber": "47051401 96 色 ダークグレー（96）",
+        "name": "セーター .-- LUCCAV （グリーン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043939_1_l.jpg",
+        "productNumber": "MA1658EW043939",
+        "brandItemNumber": "47011454 43 色 グリーン（43）",
         "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044224/",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043939/",
         "brandCode": "MA1658",
         "brandName": "MANGO",
-        "englishKey": "MICHI",
+        "englishKey": "LUCCAV",
         "relatedNames": []
       },
       "related": [
         {
-          "name": "Tシャツ .-- MICHI",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044208_1_l.jpg",
-          "productNumber": "MA1658EW044208",
-          "brandItemNumber": "47071401 96 色 ダークグレー（96）",
+          "name": "カーディガン .-- LUCCAV （インクブルー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044231_1_l.jpg",
+          "productNumber": "MA1658EW044231",
+          "brandItemNumber": "47041444 55 色 インクブルー（55）",
           "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044208/",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044231/",
           "brandCode": "MA1658",
           "brandName": "MANGO",
-          "englishKey": "MICHI",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "TRISTAN",
-      "main": {
-        "name": "カーディガン .-- TRISTAN",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044240_1_l.jpg",
-        "productNumber": "MA1658EW044240",
-        "brandItemNumber": "47051450 56 色 ネイビーブルー（56）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044240/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "TRISTAN",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "パンツ .-- TRISTAN （ネイビーブルー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044136_1_l.jpg",
-          "productNumber": "MA1658EW044136",
-          "brandItemNumber": "47091425 56 色 ネイビーブルー（56）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044136/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "TRISTAN",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "BET",
-      "main": {
-        "name": "ジーンズ .-- BET",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044280_1_l.jpg",
-        "productNumber": "MA1658EW044280",
-        "brandItemNumber": "47061418 TS 色 オープンブルー（TS）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044280/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "BET",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "ジーンズ .-- BET （オープングレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044128_1_l.jpg",
-          "productNumber": "MA1658EW044128",
-          "brandItemNumber": "47021341 TN 色 オープングレー（TN）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044128/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "BET",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "PICIS",
-      "main": {
-        "name": "パンツ .-- PICIS",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044245_1_l.jpg",
-        "productNumber": "MA1658EW044245",
-        "brandItemNumber": "47061499 99 色 ブラック（99）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044245/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "PICIS",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "シャツ .-- PICIS",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044126_1_l.jpg",
-          "productNumber": "MA1658EW044126",
-          "brandItemNumber": "47081533 99 色 ブラック（99）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044126/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "PICIS",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "INSBRUCK",
-      "main": {
-        "name": "スカート .-- INSBRUCK",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044271_1_l.jpg",
-        "productNumber": "MA1658EW044271",
-        "brandItemNumber": "47071457 76 色 ダークレッド（76）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044271/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "INSBRUCK",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "パンツ .-- INSBRUCK",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044276_1_l.jpg",
-          "productNumber": "MA1658EW044276",
-          "brandItemNumber": "47081447 76 色 ダークレッド（76）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044276/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "INSBRUCK",
-          "relatedNames": []
-        },
-        {
-          "name": "ブレザー .-- INSBRUCK",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044250_1_l.jpg",
-          "productNumber": "MA1658EW044250",
-          "brandItemNumber": "47091446 76 色 ダークレッド（76）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044250/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "INSBRUCK",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "TADEO",
-      "main": {
-        "name": "レザーベルト .-- TADEO",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044202_1_l.jpg",
-        "productNumber": "MA1658EW044202",
-        "brandItemNumber": "47091336 99 色 ブラック（99）",
-        "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044202/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "TADEO",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "レザーハンドバッグ .-- TADEO （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658AW043934_1_l.jpg",
-          "productNumber": "MA1658AW043934",
-          "brandItemNumber": "47091375 99 色 ブラック（99）",
-          "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043934/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "TADEO",
+          "englishKey": "LUCCAV",
           "relatedNames": []
         }
       ]
@@ -7296,12 +6869,12 @@
     {
       "englishKey": "CANDELA",
       "main": {
-        "name": "ピアス .-- CANDELA",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044230_1_l.jpg",
-        "productNumber": "MA1658DW044230",
-        "brandItemNumber": "47091540 OR 色 ゴールド（OR）",
+        "name": "パンプス .-- CANDELA （グレー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW044005_1_l.jpg",
+        "productNumber": "MA1658BW044005",
+        "brandItemNumber": "47021350 92 色 グレー（92）",
         "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044230/",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044005/",
         "brandCode": "MA1658",
         "brandName": "MANGO",
         "englishKey": "CANDELA",
@@ -7309,12 +6882,12 @@
       },
       "related": [
         {
-          "name": "パンプス .-- CANDELA （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW044005_1_l.jpg",
-          "productNumber": "MA1658BW044005",
-          "brandItemNumber": "47021350 92 色 グレー（92）",
+          "name": "ピアス .-- CANDELA （ゴールド）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044230_1_l.jpg",
+          "productNumber": "MA1658DW044230",
+          "brandItemNumber": "47091540 OR 色 ゴールド（OR）",
           "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044005/",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044230/",
           "brandCode": "MA1658",
           "brandName": "MANGO",
           "englishKey": "CANDELA",
@@ -7323,263 +6896,65 @@
       ]
     },
     {
-      "englishKey": "TAYLER",
+      "englishKey": "BET",
       "main": {
-        "name": "ロングワンピース .-- TAYLER3 （ブラウン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040244_1_l.jpg",
-        "productNumber": "MA1658EW040244",
-        "brandItemNumber": "27014088 68 色 ブラウン（68）",
-        "brandItemFirstDigit": "2",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040244/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "TAYLER",
-        "relatedNames": [],
-        "nameNote": "TAYLER3"
-      },
-      "related": [
-        {
-          "name": "ロングワンピース .-- TAYLER （ブラウン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040197_1_l.jpg",
-          "productNumber": "MA1658EW040197",
-          "brandItemNumber": "27004098 30 色 ブラウン（30）",
-          "brandItemFirstDigit": "2",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040197/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "TAYLER",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "IRENE",
-      "main": {
-        "name": "フラットパンプス.-- IRENE （ダークブラウン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW042332_1_l.jpg",
-        "productNumber": "MA1658BW042332",
-        "brandItemNumber": "37093882 32 色 ダークブラウン（32）",
-        "brandItemFirstDigit": "3",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042332/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "IRENE",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "フラットパンプス.-- IRENE1 （ナチュラルホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW042303_1_l.jpg",
-          "productNumber": "MA1658BW042303",
-          "brandItemNumber": "37073883 5 色 ナチュラルホワイト（5）",
-          "brandItemFirstDigit": "3",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042303/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "IRENE",
-          "relatedNames": [],
-          "nameNote": "IRENE1"
-        }
-      ]
-    },
-    {
-      "englishKey": "JOSLIN",
-      "main": {
-        "name": "ロングワンピース .-- JOSLIN （カーキ）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042423_1_l.jpg",
-        "productNumber": "MA1658EW042423",
-        "brandItemNumber": "37003872 37 色 カーキ（37）",
-        "brandItemFirstDigit": "3",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042423/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "JOSLIN",
-        "relatedNames": [
-          "ネックレス .-- JACKIE （シルバー）"
-        ]
-      },
-      "related": [
-        {
-          "name": "ロングワンピース .-- JOSLIN2 （レッド）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042357_1_l.jpg",
-          "productNumber": "MA1658EW042357",
-          "brandItemNumber": "37094089 70 色 レッド（70）",
-          "brandItemFirstDigit": "3",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042357/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "JOSLIN",
-          "relatedNames": [],
-          "nameNote": "JOSLIN2"
-        }
-      ]
-    },
-    {
-      "englishKey": "IDEALE",
-      "main": {
-        "name": "シャツ .-- IDEALE （ダークブルー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042962_1_l.jpg",
-        "productNumber": "MA1658EW042962",
-        "brandItemNumber": "37085856 57 色 ダークブルー（57）",
-        "brandItemFirstDigit": "3",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042962/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "IDEALE",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "シャツ .-- IDEALE （ナチュラルホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042635_1_l.jpg",
-          "productNumber": "MA1658EW042635",
-          "brandItemNumber": "37014084 5 色 ナチュラルホワイト（5）",
-          "brandItemFirstDigit": "3",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042635/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "IDEALE",
-          "relatedNames": []
-        },
-        {
-          "name": "シャツ .-- IDEALE （ダークパープル）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042640_1_l.jpg",
-          "productNumber": "MA1658EW042640",
-          "brandItemNumber": "37014081 66 色 ダークパープル（66）",
-          "brandItemFirstDigit": "3",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042640/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "IDEALE",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "GIULIA",
-      "main": {
-        "name": "レザーショートブーツ .-- GIULIA1 （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043738_1_l.jpg",
-        "productNumber": "MA1658BW043738",
-        "brandItemNumber": "37047775 99 色 ブラック（99）",
-        "brandItemFirstDigit": "3",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043738/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "GIULIA",
-        "relatedNames": [],
-        "nameNote": "GIULIA1"
-      },
-      "related": [
-        {
-          "name": "レザーショートブーツ .-- GIULIA （ダークブラウン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043068_1_l.jpg",
-          "productNumber": "MA1658BW043068",
-          "brandItemNumber": "37084413 32 色 ダークブラウン（32）",
-          "brandItemFirstDigit": "3",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043068/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "GIULIA",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "STEPH",
-      "main": {
-        "name": "シャツ .-- STEPH2 （パステルブルー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043091_1_l.jpg",
-        "productNumber": "MA1658EW043091",
-        "brandItemNumber": "37046367 50 色 パステルブルー（50）",
-        "brandItemFirstDigit": "3",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043091/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "STEPH",
-        "relatedNames": [],
-        "nameNote": "STEPH2"
-      },
-      "related": [
-        {
-          "name": "シャツ .-- STEPH （レッド）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043078_1_l.jpg",
-          "productNumber": "MA1658EW043078",
-          "brandItemNumber": "37086366 70 色 レッド（70）",
-          "brandItemFirstDigit": "3",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043078/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "STEPH",
-          "relatedNames": [
-            "パンツ .-- ALMOND （グレー）",
-            "ブレザー .-- ALMOND （グレー）"
-          ]
-        }
-      ]
-    },
-    {
-      "englishKey": "IVY",
-      "main": {
-        "name": "レザーローファー .-- IVY （パステルブラウン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043924_1_l.jpg",
-        "productNumber": "MA1658BW043924",
-        "brandItemNumber": "47011341 7 色 パステルブラウン（7）",
+        "name": "ジーンズ .-- BET （オープングレー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044128_1_l.jpg",
+        "productNumber": "MA1658EW044128",
+        "brandItemNumber": "47021341 TN 色 オープングレー（TN）",
         "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043924/",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044128/",
         "brandCode": "MA1658",
         "brandName": "MANGO",
-        "englishKey": "IVY",
+        "englishKey": "BET",
         "relatedNames": []
       },
       "related": [
         {
-          "name": "レザーローファー .-- IVY1 （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043915_1_l.jpg",
-          "productNumber": "MA1658BW043915",
-          "brandItemNumber": "47011342 99 色 ブラック（99）",
+          "name": "ジーンズ .-- BET （オープンブルー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW044280_1_l.jpg",
+          "productNumber": "MA1658EW044280",
+          "brandItemNumber": "47061418 TS 色 オープンブルー（TS）",
           "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043915/",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044280/",
           "brandCode": "MA1658",
           "brandName": "MANGO",
-          "englishKey": "IVY",
-          "relatedNames": [],
-          "nameNote": "IVY1"
+          "englishKey": "BET",
+          "relatedNames": []
         }
       ]
     },
     {
-      "englishKey": "LOUISA",
+      "englishKey": "DOTS4",
       "main": {
-        "name": "レザーローファー .-- LOUISA （ダークレッド）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043986_1_l.jpg",
-        "productNumber": "MA1658BW043986",
-        "brandItemNumber": "47061331 78 色 ダークレッド（78）",
+        "name": "折り畳み傘 .-- DOTS4 （ダークレッド）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044145_1_l.jpg",
+        "productNumber": "MA1658DW044145",
+        "brandItemNumber": "47071353 78 色 ダークレッド（78）",
         "brandItemFirstDigit": "4",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043986/",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044145/",
         "brandCode": "MA1658",
         "brandName": "MANGO",
-        "englishKey": "LOUISA",
+        "englishKey": "DOTS4",
         "relatedNames": []
       },
       "related": [
         {
-          "name": "レザーローファー .-- LOUISA1 （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043926_1_l.jpg",
-          "productNumber": "MA1658BW043926",
-          "brandItemNumber": "47011348 99 色 ブラック（99）",
+          "name": "スカーフ .-- DOTS4 （ブラウン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW044249_1_l.jpg",
+          "productNumber": "MA1658DW044249",
+          "brandItemNumber": "47031463 30 色 ブラウン（30）",
           "brandItemFirstDigit": "4",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043926/",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW044249/",
           "brandCode": "MA1658",
           "brandName": "MANGO",
-          "englishKey": "LOUISA",
-          "relatedNames": [],
-          "nameNote": "LOUISA1"
+          "englishKey": "DOTS4",
+          "relatedNames": []
         }
       ]
     }
   ],
-  "newCount": 20,
+  "newCount": 5,
   "displayedMainProductNumbers": [
     "MA1658EW33440",
     "MA3878EC003099",
@@ -9892,7 +9267,12 @@
     "MA1658BW043738",
     "MA1658EW043091",
     "MA1658BW043924",
-    "MA1658BW043986"
+    "MA1658BW043986",
+    "MA1658EW043930",
+    "MA1658EW043939",
+    "MA1658BW044005",
+    "MA1658EW044128",
+    "MA1658DW044145"
   ],
-  "scanned": 4271
+  "scanned": 4282
 }
