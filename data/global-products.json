@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:43:35.960Z",
+  "updatedAt": "2026-12-06T00:56:12.897Z",
   "products": [
     {
       "name": "Oversized faux fur collar jacket",
@@ -15740,6 +15740,62 @@
     },
     {
       "main": {
+        "name": "Metallic knit draped jumper",
+        "image": "https://media.mango.com/is/image/punto/37079133-08-002?wid=1024",
+        "productNumber": "37079133",
+        "baseCode": "37079133",
+        "globalCode": "37079133",
+        "colorId": "08",
+        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/party/metallic-knit-draped-jumper/37079133/08/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37005895",
+            "colorId": "TM"
+          },
+          {
+            "productNumber": "37047910",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37019143",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37085991",
+            "colorId": "OR"
+          },
+          {
+            "productNumber": "37049120",
+            "colorId": "TN"
+          },
+          {
+            "productNumber": "37017809",
+            "colorId": "35"
+          },
+          {
+            "productNumber": "37001403",
+            "colorId": "OR"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043901/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Interlinked hoop earrings",
+          "image": "https://media.mango.com/is/image/punto/37001403-OR-900?wid=1024",
+          "productNumber": "37001403",
+          "baseCode": "37001403",
+          "globalCode": "37001403",
+          "colorId": "OR",
+          "url": "https://shop.mango.com/gb/en/p/women/jewellery/earrings/interlinked-hoop-earrings/37001403/OR/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042005/"
+        }
+      ],
+      "baseCode": "37079133",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
         "name": "Wool bomber jacket - Women",
         "image": "https://media.mango.com/is/image/punto/37077795-70-002?wid=1024",
         "productNumber": "37077795",
@@ -16410,46 +16466,6 @@
     },
     {
       "main": {
-        "name": "Wrap-over faux leather skirt",
-        "image": "https://media.mango.com/is/image/punto/37097787-99-002?wid=1024",
-        "productNumber": "37097787",
-        "baseCode": "37097787",
-        "globalCode": "37097787",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/skirts/midi/wrap-over-faux-leather-skirt/37097787/99/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37037935",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37037788",
-            "colorId": "35"
-          },
-          {
-            "productNumber": "37007943",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043829/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Fine-knit cardigan with polo collar",
-          "image": "https://media.mango.com/is/image/punto/37037788-35-900?wid=1024",
-          "productNumber": "37037788",
-          "baseCode": "37037788",
-          "globalCode": "37037788",
-          "colorId": "35",
-          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/fine-knit-cardigan-with-polo-collar/37037788/35/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043620/"
-        }
-      ],
-      "baseCode": "37097787",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Faux-fur jacket with lapels",
         "image": "https://media.mango.com/is/image/punto/37089126-01-002?wid=1024",
         "productNumber": "37089126",
@@ -16802,6 +16818,46 @@
         }
       ],
       "baseCode": "37027789",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Velvet suit jacket",
+        "image": "https://media.mango.com/is/image/punto/37099114-76-002?wid=1024",
+        "productNumber": "37099114",
+        "baseCode": "37099114",
+        "globalCode": "37099114",
+        "colorId": "76",
+        "url": "https://shop.mango.com/gb/en/p/women/blazers/party/velvet-suit-jacket/37099114/76/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37088284",
+            "colorId": "76"
+          },
+          {
+            "productNumber": "37001355",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37001564",
+            "colorId": "OR"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043771/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Long triple necklace",
+          "image": "https://media.mango.com/is/image/punto/37001564-OR-900?wid=1024",
+          "productNumber": "37001564",
+          "baseCode": "37001564",
+          "globalCode": "37001564",
+          "colorId": "OR",
+          "url": "https://shop.mango.com/gb/en/p/women/jewellery/necklaces/long-triple-necklace/37001564/OR/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042242/"
+        }
+      ],
+      "baseCode": "37099114",
       "hasJapanRelations": true
     },
     {
@@ -17787,6 +17843,16 @@
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041764/"
         },
         {
+          "name": "Fine-knit cardigan with polo collar",
+          "image": "https://media.mango.com/is/image/punto/37037788-35-900?wid=1024",
+          "productNumber": "37037788",
+          "baseCode": "37037788",
+          "globalCode": "37037788",
+          "colorId": "35",
+          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/fine-knit-cardigan-with-polo-collar/37037788/35/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043620/"
+        },
+        {
           "name": "Square-toe suede heeled ankle boot",
           "image": "https://media.mango.com/is/image/punto/37045984-32-900?wid=1024",
           "productNumber": "37045984",
@@ -18764,46 +18830,6 @@
     },
     {
       "main": {
-        "name": "Striped dress with an asymmetric hem",
-        "image": "https://media.mango.com/is/image/punto/37047814-92-002?wid=1024",
-        "productNumber": "37047814",
-        "baseCode": "37047814",
-        "globalCode": "37047814",
-        "colorId": "92",
-        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/striped-dress-with-an-asymmetric-hem/37047814/92/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37045839",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37055985",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "27061333",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043440/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Leather jacket with funnel neck",
-          "image": "https://media.mango.com/is/image/punto/37045839-99-900?wid=1024",
-          "productNumber": "37045839",
-          "baseCode": "37045839",
-          "globalCode": "37045839",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/jackets/bombers/leather-jacket-with-funnel-neck/37045839/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042536/"
-        }
-      ],
-      "baseCode": "37047814",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Straight-fit jeans with studs",
         "image": "https://media.mango.com/is/image/punto/37098286-TG-002?wid=1024",
         "productNumber": "37098286",
@@ -18988,50 +19014,6 @@
         }
       ],
       "baseCode": "37047776",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Lace V-neck dress",
-        "image": "https://media.mango.com/is/image/punto/37057777-32-002?wid=1024",
-        "productNumber": "37057777",
-        "baseCode": "37057777",
-        "globalCode": "37057777",
-        "colorId": "32",
-        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/lace-v-neck-dress/37057777/32/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37099114",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37087790",
-            "colorId": "OR"
-          },
-          {
-            "productNumber": "37047924",
-            "colorId": "30"
-          },
-          {
-            "productNumber": "27051201",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043433/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Velvet suit jacket",
-          "image": "https://media.mango.com/is/image/punto/37099114-99-900?wid=1024",
-          "productNumber": "37099114",
-          "baseCode": "37099114",
-          "globalCode": "37099114",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/blazers/party/velvet-suit-jacket/37099114/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043649/"
-        }
-      ],
-      "baseCode": "37057777",
       "hasJapanRelations": true
     },
     {
@@ -20780,46 +20762,6 @@
         }
       ],
       "baseCode": "37065864",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Long-sleeve dress with side slits",
-        "image": "https://media.mango.com/is/image/punto/37006010-32-002?wid=1024",
-        "productNumber": "37006010",
-        "baseCode": "37006010",
-        "globalCode": "37006010",
-        "colorId": "32",
-        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/long-sleeve-dress-with-side-slits/37006010/32/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37077787",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37092537",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37001403",
-            "colorId": "OR"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042916/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Interlinked hoop earrings",
-          "image": "https://media.mango.com/is/image/punto/37001403-OR-900?wid=1024",
-          "productNumber": "37001403",
-          "baseCode": "37001403",
-          "globalCode": "37001403",
-          "colorId": "OR",
-          "url": "https://shop.mango.com/gb/en/p/women/jewellery/earrings/interlinked-hoop-earrings/37001403/OR/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042005/"
-        }
-      ],
-      "baseCode": "37006010",
       "hasJapanRelations": true
     },
     {
