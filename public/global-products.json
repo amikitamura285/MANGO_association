@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:04:02.628Z",
+  "updatedAt": "2026-12-07T07:56:33.732Z",
   "products": [
     {
       "name": "Oversized faux fur collar jacket",
@@ -12923,56 +12923,6 @@
   "matches": [
     {
       "main": {
-        "name": "Mid-rise balloon jeans",
-        "image": "https://media.mango.com/is/image/punto/47061418-TS-002?wid=1024",
-        "productNumber": "47061418",
-        "baseCode": "47061418",
-        "globalCode": "47061418",
-        "colorId": "TS",
-        "url": "https://shop.mango.com/gb/en/p/women/jeans/wide-leg/mid-rise-balloon-jeans/47061418/TS/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37007797",
-            "colorId": "94"
-          },
-          {
-            "productNumber": "47071352",
-            "colorId": "30"
-          },
-          {
-            "productNumber": "47011342",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044280/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Ribbed V-neck jumper",
-          "image": "https://media.mango.com/is/image/punto/37007797-94-900?wid=1024",
-          "productNumber": "37007797",
-          "baseCode": "37007797",
-          "globalCode": "37007797",
-          "colorId": "94",
-          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/ribbed-v-neck-jumper/37007797/94/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043559/"
-        },
-        {
-          "name": "Leather penny loafers",
-          "image": "https://media.mango.com/is/image/punto/47011342-99-900?wid=1024",
-          "productNumber": "47011342",
-          "baseCode": "47011342",
-          "globalCode": "47011342",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-penny-loafers/47011342/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043915/"
-        }
-      ],
-      "baseCode": "47061418",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "High-waist flared jeans",
         "image": "https://media.mango.com/is/image/punto/47091486-TN-002?wid=1024",
         "productNumber": "47091486",
@@ -14689,50 +14639,6 @@
     },
     {
       "main": {
-        "name": "High-waist flared jeans",
-        "image": "https://media.mango.com/is/image/punto/47001365-32-002?wid=1024",
-        "productNumber": "47001365",
-        "baseCode": "47001365",
-        "globalCode": "47001365",
-        "colorId": "32",
-        "url": "https://shop.mango.com/gb/en/p/women/jeans/flare/high-waist-flared-jeans/47001365/32/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47041444",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "47041412",
-            "colorId": "02"
-          },
-          {
-            "productNumber": "47011341",
-            "colorId": "07"
-          },
-          {
-            "productNumber": "47051495",
-            "colorId": "30"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044000/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Leather penny loafers",
-          "image": "https://media.mango.com/is/image/punto/47011341-07-900?wid=1024",
-          "productNumber": "47011341",
-          "baseCode": "47011341",
-          "globalCode": "47011341",
-          "colorId": "07",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-penny-loafers/47011341/07/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043924/"
-        }
-      ],
-      "baseCode": "47001365",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "High-waisted wide leg jeans with stitching",
         "image": "https://media.mango.com/is/image/punto/47001359-TS-002?wid=1024",
         "productNumber": "47001359",
@@ -15018,6 +14924,16 @@
           "colorId": "TO",
           "url": "https://shop.mango.com/gb/en/p/women/jeans/straight/mid-rise-straight-jeans/37044075/TO/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042763/"
+        },
+        {
+          "name": "Leather penny loafers",
+          "image": "https://media.mango.com/is/image/punto/47011342-99-900?wid=1024",
+          "productNumber": "47011342",
+          "baseCode": "47011342",
+          "globalCode": "47011342",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/flat-shoes/leather-penny-loafers/47011342/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043915/"
         },
         {
           "name": "Leather penny loafers",
@@ -15341,6 +15257,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043876/"
       },
       "relatedGlobal": [
+        {
+          "name": "Ribbed V-neck jumper",
+          "image": "https://media.mango.com/is/image/punto/37007797-94-900?wid=1024",
+          "productNumber": "37007797",
+          "baseCode": "37007797",
+          "globalCode": "37007797",
+          "colorId": "94",
+          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/ribbed-v-neck-jumper/37007797/94/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043559/"
+        },
         {
           "name": "Ballet pump with bow detail",
           "image": "https://media.mango.com/is/image/punto/37084440-05-900?wid=1024",
@@ -15777,54 +15703,6 @@
         }
       ],
       "baseCode": "37039121",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Metallic knit jumper",
-        "image": "https://media.mango.com/is/image/punto/37009140-OR-002?wid=1024",
-        "productNumber": "37009140",
-        "baseCode": "37009140",
-        "globalCode": "37009140",
-        "colorId": "OR",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/metallic-knit-jumper/37009140/OR/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37095999",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37047910",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37062539",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37037777",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37001338",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043730/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Stiletto heel shoe with buckle",
-          "image": "https://media.mango.com/is/image/punto/37037777-99-900?wid=1024",
-          "productNumber": "37037777",
-          "baseCode": "37037777",
-          "globalCode": "37037777",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/stiletto-heel-shoe-with-buckle/37037777/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043795/"
-        }
-      ],
-      "baseCode": "37009140",
       "hasJapanRelations": true
     },
     {
@@ -17083,50 +16961,6 @@
         }
       ],
       "baseCode": "37017774",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Blazer-style dress with ruched detail - Women",
-        "image": "https://media.mango.com/is/image/punto/37077784-99-002?wid=1024",
-        "productNumber": "37077784",
-        "baseCode": "37077784",
-        "globalCode": "37077784",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/black/blazer-style-dress-with-ruched-detail/37077784/99/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37067782",
-            "colorId": "95"
-          },
-          {
-            "productNumber": "37047775",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37047795",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37066004",
-            "colorId": "OR"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043437/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Leather pointed ankle boots",
-          "image": "https://media.mango.com/is/image/punto/37047775-99-900?wid=1024",
-          "productNumber": "37047775",
-          "baseCode": "37047775",
-          "globalCode": "37047775",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/leather-pointed-ankle-boots/37047775/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043738/"
-        }
-      ],
-      "baseCode": "37077784",
       "hasJapanRelations": true
     },
     {
@@ -19571,42 +19405,6 @@
     },
     {
       "main": {
-        "name": "Pointed toe flat shoes",
-        "image": "https://media.mango.com/is/image/punto/37093882-32-016?wid=1024",
-        "productNumber": "37093882",
-        "baseCode": "37093882",
-        "globalCode": "37093882",
-        "colorId": "32",
-        "url": "https://shop.mango.com/gb/en/p/women/shoes/ballet-flats/pointed-toe-flat-shoes/37093882/32/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37031416",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37031350",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042332/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Bow straight trousers",
-          "image": "https://media.mango.com/is/image/punto/37031416-99-900?wid=1024",
-          "productNumber": "37031416",
-          "baseCode": "37031416",
-          "globalCode": "37031416",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/smart/bow-straight-trousers/37031416/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041777/"
-        }
-      ],
-      "baseCode": "37093882",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Leather effect jacket with collar - Women",
         "image": "https://media.mango.com/is/image/punto/37064441-76-002?wid=1024",
         "productNumber": "37064441",
@@ -19739,6 +19537,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042292/"
       },
       "relatedGlobal": [
+        {
+          "name": "Bow straight trousers",
+          "image": "https://media.mango.com/is/image/punto/37031416-99-900?wid=1024",
+          "productNumber": "37031416",
+          "baseCode": "37031416",
+          "globalCode": "37031416",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/smart/bow-straight-trousers/37031416/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041777/"
+        },
         {
           "name": "Leather straps sandals",
           "image": "https://media.mango.com/is/image/punto/37001350-99-900?wid=1024",
