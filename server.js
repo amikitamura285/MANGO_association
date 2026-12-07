@@ -595,6 +595,10 @@ async function crawl() {
     const previouslySeen = new Set(previous.displayedMainProductNumbers || []);
     const variationCache = await readVariationCache();
     const variations = {};
+    // 新しい商品は、色違いが後から登録されることが多い。色違いなしと保存された新しい商品は、毎回取り直す
+    const serialOf = (code) => Number(String(code).slice(-6)) || 0;
+    const maxSerial = Math.max(0, ...urls.map((url) => serialOf(url.match(/\/(MA[0-9A-Z]+)\/?$/)?.[1])));
+    const isRecent = (code) => serialOf(code) >= maxSerial - 2500;
     let variationFallback = 0;
     let variationUnknown = 0;
     const products = (await mapConcurrent(urls, async (url) => {
@@ -603,7 +607,7 @@ async function crawl() {
         // 色違いの結果は保存しておき、毎回は取り直さない。商品ごとに決まった曜日(7日で一巡)と、保存のない新しい商品だけ、取りに行く。
         // 色違いは、お互いを挙げ合うため、新しい色が加わっても、その新しい商品の取得で、古い商品とつながる
         const cached = variationCache[product.productNumber];
-        const looked = cached && !variationDueToday(product.productNumber) ? cached : await fetchVariationProductNumbers(product.productNumber);
+        const looked = cached && !(cached.length === 0 && isRecent(product.productNumber)) && !variationDueToday(product.productNumber) ? cached : await fetchVariationProductNumbers(product.productNumber);
         if (looked) {
           product.variationProductNumbers = looked;
         } else if (cached) {
