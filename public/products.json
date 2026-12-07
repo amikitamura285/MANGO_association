@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:09:56.220Z",
+  "updatedAt": "2026-12-07T03:15:32.295Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -6766,38 +6766,8 @@
       "relatedNames": []
     }
   ],
-  "groups": [
-    {
-      "englishKey": "SPRING",
-      "main": {
-        "name": "ロングワンピース .-- SPRING （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041452_1_l.jpg",
-        "productNumber": "MA1658EW041452",
-        "brandItemNumber": "27009086 99 色 ブラック（99）",
-        "brandItemFirstDigit": "2",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041452/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "SPRING",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "ロングワンピース .-- SPRING （ミディアムブルー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041451_1_l.jpg",
-          "productNumber": "MA1658EW041451",
-          "brandItemNumber": "27009086 52 色 ミディアムブルー（52）",
-          "brandItemFirstDigit": "2",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041451/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "SPRING",
-          "relatedNames": []
-        }
-      ]
-    }
-  ],
-  "newCount": 1,
+  "groups": [],
+  "newCount": 0,
   "displayedMainProductNumbers": [
     "MA1658EW33440",
     "MA3878EC003099",
