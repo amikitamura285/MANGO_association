@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:56:28.672Z",
+  "updatedAt": "2026-12-08T06:39:05.700Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -833,6 +833,30 @@
       ]
     },
     {
+      "name": "パンプス .-- PUNT （ダークブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW039976_1_l.jpg",
+      "productNumber": "MA1658BW039976",
+      "brandItemNumber": "27052544 CG 色 ダークブラウン（CG）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW039976/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "PUNT",
+      "relatedNames": []
+    },
+    {
+      "name": "パンプス .-- PUNT （ダークブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW039977_1_l.jpg",
+      "productNumber": "MA1658BW039977",
+      "brandItemNumber": "27052544 32 色 ダークブラウン（32）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW039977/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "PUNT",
+      "relatedNames": []
+    },
+    {
       "name": "ピアス .-- ELENA （シルバー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW040002_1_l.jpg",
       "productNumber": "MA1658DW040002",
@@ -1171,6 +1195,30 @@
       "relatedNames": [
         "パンツ .-- LISBOA （ホワイト）"
       ]
+    },
+    {
+      "name": "ブレザー .-- PBGABI （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040324_1_l.jpg",
+      "productNumber": "MA1658EW040324",
+      "brandItemNumber": "27094774 99 色 ブラック（99）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040324/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "PBGABI",
+      "relatedNames": []
+    },
+    {
+      "name": "ブレザー .-- PBGABI （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040325_1_l.jpg",
+      "productNumber": "MA1658EW040325",
+      "brandItemNumber": "27094774 17 色 ブラウン（17）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040325/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "PBGABI",
+      "relatedNames": []
     },
     {
       "name": "ジーンズ .-- STUDS （ダークブラウン）",
@@ -3705,7 +3753,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "RUA",
-      "relatedNames": []
+      "relatedNames": [
+        "ボストンバッグ G .-- PIPO （ライトベージュ）"
+      ]
     },
     {
       "name": "シャツ .-- RUA （ブラウン）",
@@ -5049,7 +5099,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "RIGA",
-      "relatedNames": []
+      "relatedNames": [
+        "セーター .-- LAYE （ホワイト）"
+      ]
     },
     {
       "name": "パンツ .-- RIGA （ナチュラルホワイト）",
@@ -6013,30 +6065,6 @@
       ]
     },
     {
-      "name": "コート .-- FOXY （ライトベージュ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043656_1_l.jpg",
-      "productNumber": "MA1658EW043656",
-      "brandItemNumber": "37089141 9 色 ライトベージュ（9）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043656/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "FOXY",
-      "relatedNames": []
-    },
-    {
-      "name": "フェイクダウンジャケット .-- FOXY （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043765_1_l.jpg",
-      "productNumber": "MA1658EW043765",
-      "brandItemNumber": "37008274 99 色 ブラック（99）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043765/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "FOXY",
-      "relatedNames": []
-    },
-    {
       "name": "トートバッグ .-- CAMILA （ダークレッド）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658AW043657_1_l.jpg",
       "productNumber": "MA1658AW043657",
@@ -6328,7 +6356,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "SOFIA",
-      "relatedNames": []
+      "relatedNames": [
+        "サングラス .-- JEANNE （ブラック）"
+      ]
     },
     {
       "name": "トップス .-- ARES （ナチュラルホワイト）",
@@ -6354,7 +6384,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "ARES",
-      "relatedNames": []
+      "relatedNames": [
+        "パンツ .-- DELFI （ブラック）"
+      ]
     },
     {
       "name": "トップス .-- ARES （ダークブルー）",
@@ -6416,11 +6448,72 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "BIBIANA",
-      "relatedNames": []
+      "relatedNames": [
+        "トートバッグ G-- BIBIANA （ブラック）"
+      ]
     }
   ],
-  "groups": [],
-  "newCount": 0,
+  "groups": [
+    {
+      "englishKey": "PUNT",
+      "main": {
+        "name": "パンプス .-- PUNT （ダークブラウン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW039977_1_l.jpg",
+        "productNumber": "MA1658BW039977",
+        "brandItemNumber": "27052544 32 色 ダークブラウン（32）",
+        "brandItemFirstDigit": "2",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW039977/",
+        "brandCode": "MA1658",
+        "brandName": "MANGO",
+        "englishKey": "PUNT",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "パンプス .-- PUNT （ダークブラウン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW039976_1_l.jpg",
+          "productNumber": "MA1658BW039976",
+          "brandItemNumber": "27052544 CG 色 ダークブラウン（CG）",
+          "brandItemFirstDigit": "2",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW039976/",
+          "brandCode": "MA1658",
+          "brandName": "MANGO",
+          "englishKey": "PUNT",
+          "relatedNames": []
+        }
+      ]
+    },
+    {
+      "englishKey": "PBGABI",
+      "main": {
+        "name": "ブレザー .-- PBGABI （ブラック）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040324_1_l.jpg",
+        "productNumber": "MA1658EW040324",
+        "brandItemNumber": "27094774 99 色 ブラック（99）",
+        "brandItemFirstDigit": "2",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040324/",
+        "brandCode": "MA1658",
+        "brandName": "MANGO",
+        "englishKey": "PBGABI",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "ブレザー .-- PBGABI （ブラウン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040325_1_l.jpg",
+          "productNumber": "MA1658EW040325",
+          "brandItemNumber": "27094774 17 色 ブラウン（17）",
+          "brandItemFirstDigit": "2",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040325/",
+          "brandCode": "MA1658",
+          "brandName": "MANGO",
+          "englishKey": "PBGABI",
+          "relatedNames": []
+        }
+      ]
+    }
+  ],
+  "newCount": 2,
   "displayedMainProductNumbers": [
     "MA1658EW33440",
     "MA3878EC003099",
@@ -8742,7 +8835,9 @@
     "MA1658EW040753",
     "MA1658EW040754",
     "MA1658EW041451",
-    "MA1658EW041452"
+    "MA1658EW041452",
+    "MA1658BW039977",
+    "MA1658EW040324"
   ],
-  "scanned": 4244
+  "scanned": 4236
 }
