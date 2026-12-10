@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:24:16.872Z",
+  "updatedAt": "2026-12-10T09:07:27.374Z",
   "products": [
     {
       "name": "Coat with detachable fur-effect ends",
@@ -12337,50 +12337,6 @@
     },
     {
       "main": {
-        "name": "Knitted jumper with scarf detail",
-        "image": "https://media.mango.com/is/image/punto/47061535-30-002?wid=1024",
-        "productNumber": "47061535",
-        "baseCode": "47061535",
-        "globalCode": "47061535",
-        "colorId": "30",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/knitted-jumper-with-scarf-detail/47061535/30/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37034474",
-            "colorId": "37"
-          },
-          {
-            "productNumber": "37045980",
-            "colorId": "92"
-          },
-          {
-            "productNumber": "47051343",
-            "colorId": "30"
-          },
-          {
-            "productNumber": "47071352",
-            "colorId": "30"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044248/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Pointed-toe court shoe in leather effect",
-          "image": "https://media.mango.com/is/image/punto/37045980-92-900?wid=1024",
-          "productNumber": "37045980",
-          "baseCode": "37045980",
-          "globalCode": "37045980",
-          "colorId": "92",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/pointed-toe-court-shoe-in-leather-effect/37045980/92/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043368/"
-        }
-      ],
-      "baseCode": "47061535",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Quilted pearl ballerina pump",
         "image": "https://media.mango.com/is/image/punto/47091384-99-016?wid=1024",
         "productNumber": "47091384",
@@ -12655,6 +12611,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044211/"
       },
       "relatedGlobal": [
+        {
+          "name": "Pointed-toe court shoe in leather effect",
+          "image": "https://media.mango.com/is/image/punto/37045980-92-900?wid=1024",
+          "productNumber": "37045980",
+          "baseCode": "37045980",
+          "globalCode": "37045980",
+          "colorId": "92",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/pointed-toe-court-shoe-in-leather-effect/37045980/92/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043368/"
+        },
         {
           "name": "Oval shoulder bag",
           "image": "https://media.mango.com/is/image/punto/47011355-78-900?wid=1024",

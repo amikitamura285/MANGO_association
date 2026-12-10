@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:24:11.946Z",
+  "updatedAt": "2026-12-10T09:07:22.334Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -909,17 +909,17 @@
       "relatedNames": []
     },
     {
-      "name": "セーター .-- SEVILLA （ダークブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041091_1_l.jpg",
-      "productNumber": "MA1658EW041091",
-      "brandItemNumber": "27007153 32 色 ダークブラウン（32）",
+      "name": "セーター .-- SEVILLA （ナチュラルホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041090_1_l.jpg",
+      "productNumber": "MA1658EW041090",
+      "brandItemNumber": "27007153 2 色 ナチュラルホワイト（2）",
       "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041091/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041090/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "SEVILLA",
       "relatedNames": [
-        "トップス .-- SEVILLA （ダークブラウン）"
+        "トップス .-- SEVILLA （ナチュラルホワイト）"
       ]
     },
     {
@@ -1817,6 +1817,30 @@
       "relatedNames": [
         "スカート .-- AURA （ダークブラウン）"
       ]
+    },
+    {
+      "name": "トップス .-- GALA （ナチュラルホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041119_1_l.jpg",
+      "productNumber": "MA1658EW041119",
+      "brandItemNumber": "27027168 5 色 ナチュラルホワイト（5）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041119/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "GALA",
+      "relatedNames": []
+    },
+    {
+      "name": "シャツ .-- GALA （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041469_1_l.jpg",
+      "productNumber": "MA1658EW041469",
+      "brandItemNumber": "27098660 30 色 ブラウン（30）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041469/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "GALA",
+      "relatedNames": []
     },
     {
       "name": "ピアス .-- AVA （ゴールド）",
@@ -6370,54 +6394,8 @@
       ]
     }
   ],
-  "groups": [
-    {
-      "englishKey": "SEVILLA",
-      "main": {
-        "name": "セーター .-- SEVILLA （ダークブラウン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041091_1_l.jpg",
-        "productNumber": "MA1658EW041091",
-        "brandItemNumber": "27007153 32 色 ダークブラウン（32）",
-        "brandItemFirstDigit": "2",
-        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041091/",
-        "brandCode": "MA1658",
-        "brandName": "MANGO",
-        "englishKey": "SEVILLA",
-        "relatedNames": [
-          "トップス .-- SEVILLA （ダークブラウン）"
-        ]
-      },
-      "related": [
-        {
-          "name": "Tシャツ .-- SEVILLA （ラスト-コッパー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040066_1_l.jpg",
-          "productNumber": "MA1658EW040066",
-          "brandItemNumber": "27054096 79 色 ラスト-コッパー（79）",
-          "brandItemFirstDigit": "2",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040066/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "SEVILLA",
-          "relatedNames": []
-        },
-        {
-          "name": "トップス .-- SEVILLA （ナチュラルホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041141_1_l.jpg",
-          "productNumber": "MA1658EW041141",
-          "brandItemNumber": "27017148 2 色 ナチュラルホワイト（2）",
-          "brandItemFirstDigit": "2",
-          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041141/",
-          "brandCode": "MA1658",
-          "brandName": "MANGO",
-          "englishKey": "SEVILLA",
-          "relatedNames": [
-            "セーター .-- SEVILLA （ナチュラルホワイト）"
-          ]
-        }
-      ]
-    }
-  ],
-  "newCount": 1,
+  "groups": [],
+  "newCount": 0,
   "displayedMainProductNumbers": [
     "MA1658EW33440",
     "MA3878EC003099",
@@ -8745,5 +8723,5 @@
     "MA1658EW040325",
     "MA1658EW041091"
   ],
-  "scanned": 4216
+  "scanned": 4234
 }
