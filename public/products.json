@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:13:26.115Z",
+  "updatedAt": "2026-12-10T03:29:21.188Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -4119,18 +4119,6 @@
       "brandItemNumber": "37036367 8 色 ライトベージュ（8）",
       "brandItemFirstDigit": "3",
       "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043119/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "CHARLIE",
-      "relatedNames": []
-    },
-    {
-      "name": "ショルダーバッグ .-- CHARLIE （ダークレッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658AW043246_1_l.jpg",
-      "productNumber": "MA1658AW043246",
-      "brandItemNumber": "37026368 78 色 ダークレッド（78）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043246/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "CHARLIE",
@@ -8722,5 +8710,5 @@
     "MA1658EW040324",
     "MA1658EW040325"
   ],
-  "scanned": 4233
+  "scanned": 4221
 }
