@@ -215,6 +215,19 @@ function representativeProducts(products) {
     find(product.productNumber);
     for (const code of product.variationProductNumbers || []) union(product.productNumber, code);
   }
+  // 色違いは、商品ページにある品番(8桁の数字)が同じ。日本サイトの色違いAPIが取得できなかったり古かったりしても、つながるようにする
+  const byItemCode = new Map();
+  let linkedByItemCode = 0;
+  for (const product of products) {
+    const itemCode = String(product.brandItemNumber || "").match(/^\s*(\d{6,})/)?.[1];
+    if (!itemCode) continue;
+    const key = `${product.brandCode}:${itemCode}`;
+    if (byItemCode.has(key)) {
+      if (find(byItemCode.get(key)) !== find(product.productNumber)) linkedByItemCode += 1;
+      union(byItemCode.get(key), product.productNumber);
+    } else byItemCode.set(key, product.productNumber);
+  }
+  console.log(`Colour variants linked by item code only: ${linkedByItemCode}`);
   const best = new Map();
   for (const product of products) {
     const root = find(product.productNumber);
