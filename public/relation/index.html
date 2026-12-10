@@ -16,6 +16,7 @@
       <button class="main-tab is-active" type="button" data-view="relationView">関連付け</button>
       <button class="main-tab" type="button" data-view="globalRelationView">グローバル関連付け</button>
       <button class="main-tab" type="button" data-view="earringView">ピアス画像生成</button>
+      <button class="main-tab" type="button" data-view="pressView">プレス在庫返却</button>
     </nav>
   </header>
 
@@ -290,16 +291,62 @@
         </div>
       </div>
     </section>
+    <section id="pressView" class="relation-view" hidden>
+      <div class="relation-hero">
+        <p class="eyebrow">PRESS STOCK RETURN</p>
+        <h1>プレス在庫 <em>返却リスト</em></h1>
+        <p class="lead">LOCOREの在庫マスタ(拠点 4：★MANGOプレスルーム★)にある商品を、EC在庫が少ない順に並べています。<br>EC在庫は倉庫の「引当可能」の数(今ECで売れる数)です。毎朝自動で更新します。</p>
+      </div>
+      <div class="relation-summary">
+        <div>
+          <span class="summary-label">PRESS SKU</span>
+          <strong id="pressCount">—</strong>
+        </div>
+        <div>
+          <span class="summary-label">EC STOCK 0–1</span>
+          <strong id="pressLowCount">—</strong>
+        </div>
+        <div>
+          <span class="summary-label">LAST UPDATED</span>
+          <strong id="pressUpdatedAt">—</strong>
+        </div>
+      </div>
+      <div class="resize-tool press-tool">
+        <div class="press-filters">
+          <label class="resize-field"><span>EC在庫</span>
+            <select id="pressEcFilter">
+              <option value="">すべて</option>
+              <option value="0">0</option>
+              <option value="1">1以下</option>
+              <option value="2">2以下</option>
+              <option value="3">3以下</option>
+              <option value="5">5以下</option>
+            </select>
+          </label>
+          <label class="resize-field press-search"><span>検索(商品名・品番・カラー)</span><input id="pressSearch" type="search" placeholder="例: BOREAL / 47081448"></label>
+          <div class="resize-actions"><button id="pressCsv" type="button" class="is-secondary">CSVダウンロード</button></div>
+        </div>
+        <p id="pressStatus" class="resize-note" role="status"></p>
+        <div class="press-table-wrap">
+          <table class="press-table">
+            <thead>
+              <tr><th>#</th><th></th><th>商品</th><th>品番 / カラー</th><th>サイズ</th><th>シーズン</th><th class="num">価格(税抜)</th><th class="num">EC在庫</th><th class="num">プレス</th></tr>
+            </thead>
+            <tbody id="pressRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <span>MANGO FINDER</span>
-    <span>DATA SOURCE: MANGO JAPAN / GLOBAL PUBLIC PRODUCT PAGES</span>
+    <span>DATA SOURCE: MANGO JAPAN / GLOBAL PUBLIC PRODUCT PAGES / LOCORE</span>
   </footer>
 
   <script>
     // 新しいタブでも常に最新のCSS/JSを読み込む(ブラウザに残った古い版を使わない)
-    ["tools/global-match.js", "app.js", "global-update.js", "resize.js", "compress.js", "earring.js"].forEach(function (name) {
+    ["tools/global-match.js", "app.js", "global-update.js", "resize.js", "compress.js", "earring.js", "press.js"].forEach(function (name) {
       document.write('<script src="../' + name + '?v=' + Date.now() + '"><\/script>');
     });
   </script>

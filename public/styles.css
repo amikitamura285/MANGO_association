@@ -535,3 +535,27 @@ footer {
 .checked-toggle:hover { background: var(--ink); color: var(--white); }
 .changed-note { margin: 0; padding: 8px 18px; background: #e8ff67; color: var(--ink); font: 11px/1.5 'DM Mono', monospace; }
 .name-note { display: inline-block; margin: 8px 0 0; padding: 3px 8px; background: #e8ff67; color: var(--ink); font: 11px 'DM Mono', monospace; letter-spacing: .04em; }
+
+/* プレス在庫返却リスト */
+.press-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; }
+.press-filters .resize-actions { margin-bottom: 0; }
+.press-search { flex: 1 1 260px; }
+.press-search input { padding: 10px; border: 1px solid var(--line); background: var(--white); color: var(--ink); font: 14px 'DM Sans', sans-serif; }
+.press-table-wrap { margin-top: 18px; overflow-x: auto; background: var(--white); border: 1px solid var(--line); }
+.press-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.press-table th { position: sticky; top: 0; background: var(--white); text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--ink); font: 11px 'DM Mono', monospace; color: var(--muted); letter-spacing: .06em; white-space: nowrap; }
+.press-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.press-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.press-table a { text-decoration: none; }
+.press-table a:hover { text-decoration: underline; }
+.press-rank { color: var(--muted); font: 11px 'DM Mono', monospace; }
+.press-thumb { width: 44px; height: 62px; object-fit: cover; background: #f1efeb; }
+.press-name { min-width: 180px; font-weight: 600; }
+.press-code { white-space: nowrap; font: 12px 'DM Mono', monospace; }
+.press-code span, .press-season { color: var(--muted); font-size: 12px; }
+.press-table s { color: var(--muted); }
+.press-ec { font-weight: 700; font-size: 15px; }
+.press-ec small { display: block; font-weight: 400; font-size: 10px; color: var(--muted); }
+.press-table tr.is-zero td { background: #ffe9e6; }
+.press-table tr.is-low td { background: #fff4e0; }
+.press-table tr.is-warn td { background: #fffbe8; }
