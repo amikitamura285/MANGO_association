@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:54:00.292Z",
+  "updatedAt": "2026-12-12T10:19:28.939Z",
   "products": [
     {
       "name": "Square earrings",
@@ -16444,62 +16444,6 @@
     },
     {
       "main": {
-        "name": "Metallic knit draped jumper",
-        "image": "https://media.mango.com/is/image/punto/37079133-08-002?wid=1024",
-        "productNumber": "37079133",
-        "baseCode": "37079133",
-        "globalCode": "37079133",
-        "colorId": "08",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/party/metallic-knit-draped-jumper/37079133/08/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37005895",
-            "colorId": "TM"
-          },
-          {
-            "productNumber": "37047910",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37019143",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37085991",
-            "colorId": "OR"
-          },
-          {
-            "productNumber": "37049120",
-            "colorId": "TN"
-          },
-          {
-            "productNumber": "37017809",
-            "colorId": "35"
-          },
-          {
-            "productNumber": "37001403",
-            "colorId": "OR"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043901/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Interlinked hoop earrings",
-          "image": "https://media.mango.com/is/image/punto/37001403-OR-900?wid=1024",
-          "productNumber": "37001403",
-          "baseCode": "37001403",
-          "globalCode": "37001403",
-          "colorId": "OR",
-          "url": "https://shop.mango.com/gb/en/p/women/jewellery/earrings/interlinked-hoop-earrings/37001403/OR/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042005/"
-        }
-      ],
-      "baseCode": "37079133",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Wool bomber jacket",
         "image": "https://media.mango.com/is/image/punto/37077795-70-002?wid=1024",
         "productNumber": "37077795",
@@ -21225,6 +21169,16 @@
           "colorId": "99",
           "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/strappy-stiletto-heel-shoe-with-rhinestones/37077787/99/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043812/"
+        },
+        {
+          "name": "Interlinked hoop earrings",
+          "image": "https://media.mango.com/is/image/punto/37001403-OR-900?wid=1024",
+          "productNumber": "37001403",
+          "baseCode": "37001403",
+          "globalCode": "37001403",
+          "colorId": "OR",
+          "url": "https://shop.mango.com/gb/en/p/women/jewellery/earrings/interlinked-hoop-earrings/37001403/OR/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042005/"
         }
       ],
       "baseCode": "37006010",
