@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:53:00.796Z",
+  "updatedAt": "2026-12-16T09:10:39.304Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -954,6 +954,32 @@
       ]
     },
     {
+      "name": "ジャケット .-- NEGRONI （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040195_1_l.jpg",
+      "productNumber": "MA1658EW040195",
+      "brandItemNumber": "27074101 99 色 ブラック（99）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040195/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "NEGRONI",
+      "relatedNames": []
+    },
+    {
+      "name": "パンツ .-- NEGRONI （ナチュラルホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040547_1_l.jpg",
+      "productNumber": "MA1658EW040547",
+      "brandItemNumber": "27095843 2 色 ナチュラルホワイト（2）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040547/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "NEGRONI",
+      "relatedNames": [
+        "ジャケット .-- NEGRONI （ナチュラルホワイト）"
+      ]
+    },
+    {
       "name": "ロングワンピース .-- MARIA （ダークレッド）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040196_1_l.jpg",
       "productNumber": "MA1658EW040196",
@@ -1151,6 +1177,30 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "CANNOLI",
+      "relatedNames": []
+    },
+    {
+      "name": "ジーンズ .-- BLANCA （ダークブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040354_1_l.jpg",
+      "productNumber": "MA1658EW040354",
+      "brandItemNumber": "27004108 32 色 ダークブラウン（32）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040354/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "BLANCA",
+      "relatedNames": []
+    },
+    {
+      "name": "シャツ .-- BLANCA （ナチュラルホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040759_1_l.jpg",
+      "productNumber": "MA1658EW040759",
+      "brandItemNumber": "27045827 2 色 ナチュラルホワイト（2）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040759/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "BLANCA",
       "relatedNames": []
     },
     {
@@ -1397,30 +1447,6 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "P CORFU",
-      "relatedNames": []
-    },
-    {
-      "name": "クロップドジャケット .-- AMELIA （ダークブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040539_1_l.jpg",
-      "productNumber": "MA1658EW040539",
-      "brandItemNumber": "27045819 32 色 ダークブラウン（32）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040539/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "AMELIA",
-      "relatedNames": []
-    },
-    {
-      "name": "ピアス .-- AMELIA （シルバー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW041284_1_l.jpg",
-      "productNumber": "MA1658DW041284",
-      "brandItemNumber": "27017795 PL 色 シルバー（PL）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW041284/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "AMELIA",
       "relatedNames": []
     },
     {
@@ -3978,35 +4004,6 @@
       ]
     },
     {
-      "name": "レザージャケット .-- SHOPER （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042536_1_l.jpg",
-      "productNumber": "MA1658EW042536",
-      "brandItemNumber": "37045839 99 色 ブラック（99）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042536/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "SHOPER",
-      "relatedNames": [
-        "パンツ.-- PICCOLA （ブラック）",
-        "プレーンパンプス .-- RUMBA （ナチュラルホワイト）"
-      ]
-    },
-    {
-      "name": "コート .-- SHOPER （グレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043106_1_l.jpg",
-      "productNumber": "MA1658EW043106",
-      "brandItemNumber": "37016747 92 色 グレー（92）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043106/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "SHOPER",
-      "relatedNames": [
-        "レザープレーンパンプス .-- ERGO （ダークレッド）"
-      ]
-    },
-    {
       "name": "ピアス .-- LINA （ゴールド）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658DW042546_1_l.jpg",
       "productNumber": "MA1658DW042546",
@@ -5994,6 +5991,30 @@
       ]
     },
     {
+      "name": "コート .-- FOXY （ライトベージュ）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043656_1_l.jpg",
+      "productNumber": "MA1658EW043656",
+      "brandItemNumber": "37089141 9 色 ライトベージュ（9）",
+      "brandItemFirstDigit": "3",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043656/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "FOXY",
+      "relatedNames": []
+    },
+    {
+      "name": "フェイクダウンジャケット .-- FOXY （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043765_1_l.jpg",
+      "productNumber": "MA1658EW043765",
+      "brandItemNumber": "37008274 99 色 ブラック（99）",
+      "brandItemFirstDigit": "3",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043765/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "FOXY",
+      "relatedNames": []
+    },
+    {
       "name": "トートバッグ .-- CAMILA （ダークレッド）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658AW043657_1_l.jpg",
       "productNumber": "MA1658AW043657",
@@ -6301,7 +6322,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "PALOMA",
-      "relatedNames": []
+      "relatedNames": [
+        "レザーローファー .-- IVY1 （ブラック）"
+      ]
     },
     {
       "name": "ジーンズ .-- JESSIE （オープングレー）",
@@ -9254,5 +9277,5 @@
     "MA1658EW044362",
     "MA1658EW044519"
   ],
-  "scanned": 4383
+  "scanned": 4388
 }

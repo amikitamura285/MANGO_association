@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:38:34.967Z",
+  "updatedAt": "2026-12-16T09:10:44.267Z",
   "products": [
     {
       "name": "Asymmetric A-line skirt - Women",
@@ -19401,16 +19401,6 @@
       },
       "relatedGlobal": [
         {
-          "name": "Leather jacket with funnel neck",
-          "image": "https://media.mango.com/is/image/punto/37045839-99-900?wid=1024",
-          "productNumber": "37045839",
-          "baseCode": "37045839",
-          "globalCode": "37045839",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/jackets/bombers/leather-jacket-with-funnel-neck/37045839/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042536/"
-        },
-        {
           "name": "Bowling bag with zips",
           "image": "https://media.mango.com/is/image/punto/37094098-CU-900?wid=1024",
           "productNumber": "37094098",
@@ -19834,6 +19824,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043410/"
       },
       "relatedGlobal": [
+        {
+          "name": "Suede-effect coat with fur trim",
+          "image": "https://media.mango.com/is/image/punto/37028281-09-900?wid=1024",
+          "productNumber": "37028281",
+          "baseCode": "37028281",
+          "globalCode": "37028281",
+          "colorId": "09",
+          "url": "https://shop.mango.com/gb/en/p/women/coats/coats/suede-effect-coat-with-fur-trim/37028281/09/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043876/"
+        },
         {
           "name": "Suede-effect faux-fur jacket",
           "image": "https://media.mango.com/is/image/punto/37098277-30-900?wid=1024",
@@ -20426,50 +20426,6 @@
         }
       ],
       "baseCode": "37075880",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Printed pleated dress",
-        "image": "https://media.mango.com/is/image/punto/37085859-99-002?wid=1024",
-        "productNumber": "37085859",
-        "baseCode": "37085859",
-        "globalCode": "37085859",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/printed-pleated-dress/37085859/99/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37055989",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37036366",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37001337",
-            "colorId": "32"
-          },
-          {
-            "productNumber": "27026717",
-            "colorId": "03"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043225/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Double-breasted suit jacket",
-          "image": "https://media.mango.com/is/image/punto/37036366-99-900?wid=1024",
-          "productNumber": "37036366",
-          "baseCode": "37036366",
-          "globalCode": "37036366",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/blazers/fitted/double-breasted-suit-jacket/37036366/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043033/"
-        }
-      ],
-      "baseCode": "37085859",
       "hasJapanRelations": true
     },
     {
