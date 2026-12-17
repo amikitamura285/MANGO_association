@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:37:46.873Z",
+  "updatedAt": "2026-12-17T04:53:15.010Z",
   "products": [
     {
       "name": "Asymmetric A-line skirt - Women",
@@ -14409,6 +14409,70 @@
     },
     {
       "main": {
+        "name": "Ribbed Asymmetric sweater - Women",
+        "image": "https://media.mango.com/is/image/punto/47001467-05-002?wid=1024",
+        "productNumber": "47001467",
+        "baseCode": "47001467",
+        "globalCode": "47001467",
+        "colorId": "05",
+        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/ribbed-asymmetric-sweater/47001467/05/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "47091456",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "47001346",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "47011355",
+            "colorId": "78"
+          },
+          {
+            "productNumber": "47071331",
+            "colorId": "99"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044507/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "High-waist suits trousers",
+          "image": "https://media.mango.com/is/image/punto/47091456-99-900?wid=1024",
+          "productNumber": "47091456",
+          "baseCode": "47091456",
+          "globalCode": "47091456",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/plus-sizes/high-waist-suits-trousers/47091456/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044018/"
+        },
+        {
+          "name": "Block-heel ankle boots",
+          "image": "https://media.mango.com/is/image/punto/47001346-99-900?wid=1024",
+          "productNumber": "47001346",
+          "baseCode": "47001346",
+          "globalCode": "47001346",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/block-heel-ankle-boots/47001346/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044052/"
+        },
+        {
+          "name": "Oval shoulder bag",
+          "image": "https://media.mango.com/is/image/punto/47011355-78-900?wid=1024",
+          "productNumber": "47011355",
+          "baseCode": "47011355",
+          "globalCode": "47011355",
+          "colorId": "78",
+          "url": "https://shop.mango.com/gb/en/p/women/bags/shoulder/oval-shoulder-bag/47011355/78/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW044090/"
+        }
+      ],
+      "baseCode": "47001467",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
         "name": "High neck sweater with zip",
         "image": "https://media.mango.com/is/image/punto/47001459-65-002?wid=1024",
         "productNumber": "47001459",
@@ -14690,6 +14754,16 @@
       },
       "relatedGlobal": [
         {
+          "name": "Buckle handbag",
+          "image": "https://media.mango.com/is/image/punto/47071419-99-900?wid=1024",
+          "productNumber": "47071419",
+          "baseCode": "47071419",
+          "globalCode": "47071419",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/bags/handbags/buckle-handbag/47071419/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW044342/"
+        },
+        {
           "name": "Buckle flat shoes",
           "image": "https://media.mango.com/is/image/punto/37073883-05-900?wid=1024",
           "productNumber": "37073883",
@@ -14917,6 +14991,46 @@
     },
     {
       "main": {
+        "name": "Asymmetric A-line skirt - Women",
+        "image": "https://media.mango.com/is/image/punto/47061536-99-002?wid=1024",
+        "productNumber": "47061536",
+        "baseCode": "47061536",
+        "globalCode": "47061536",
+        "colorId": "99",
+        "url": "https://shop.mango.com/gb/en/p/women/skirts/knitwear/asymmetric-a-line-skirt/47061536/99/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37046368",
+            "colorId": "01"
+          },
+          {
+            "productNumber": "37027925",
+            "colorId": "32"
+          },
+          {
+            "productNumber": "47031325",
+            "colorId": "99"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044415/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Fitted cotton shirt",
+          "image": "https://media.mango.com/is/image/punto/37046368-01-900?wid=1024",
+          "productNumber": "37046368",
+          "baseCode": "37046368",
+          "globalCode": "37046368",
+          "colorId": "01",
+          "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/fitted-cotton-shirt/37046368/01/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043037/"
+        }
+      ],
+      "baseCode": "47061536",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
         "name": "Side-tie top",
         "image": "https://media.mango.com/is/image/punto/47072544-70-002?wid=1024",
         "productNumber": "47072544",
@@ -14945,6 +15059,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044412/"
       },
       "relatedGlobal": [
+        {
+          "name": "Pleated suit trousers",
+          "image": "https://media.mango.com/is/image/punto/47092544-70-900?wid=1024",
+          "productNumber": "47092544",
+          "baseCode": "47092544",
+          "globalCode": "47092544",
+          "colorId": "70",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/smart/pleated-suit-trousers/47092544/70/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044492/"
+        },
         {
           "name": "Leather-effect belt with metal buckle",
           "image": "https://media.mango.com/is/image/punto/47031354-78-900?wid=1024",
@@ -15211,6 +15335,96 @@
     },
     {
       "main": {
+        "name": "Leather effect jacket with collar - Women",
+        "image": "https://media.mango.com/is/image/punto/47041465-30-002?wid=1024",
+        "productNumber": "47041465",
+        "baseCode": "47041465",
+        "globalCode": "47041465",
+        "colorId": "30",
+        "url": "https://shop.mango.com/gb/en/p/women/jackets/bombers/leather-effect-jacket-with-collar/47041465/30/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "47061377",
+            "colorId": "32"
+          },
+          {
+            "productNumber": "47031439",
+            "colorId": "TN"
+          },
+          {
+            "productNumber": "37005999",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "47011356",
+            "colorId": "32"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044346/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Leather ankle boots with block heel",
+          "image": "https://media.mango.com/is/image/punto/37005999-99-900?wid=1024",
+          "productNumber": "37005999",
+          "baseCode": "37005999",
+          "globalCode": "37005999",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/leather-ankle-boots-with-block-heel/37005999/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043276/"
+        }
+      ],
+      "baseCode": "47041465",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Knitted cardigan with faux fur detail",
+        "image": "https://media.mango.com/is/image/punto/47071539-30-002?wid=1024",
+        "productNumber": "47071539",
+        "baseCode": "47071539",
+        "globalCode": "47071539",
+        "colorId": "30",
+        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/knitted-cardigan-with-faux-fur-detail/47071539/30/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "47061342",
+            "colorId": "32"
+          },
+          {
+            "productNumber": "37005996",
+            "colorId": "99"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044340/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Suede bucket bag",
+          "image": "https://media.mango.com/is/image/punto/47061342-32-900?wid=1024",
+          "productNumber": "47061342",
+          "baseCode": "47061342",
+          "globalCode": "47061342",
+          "colorId": "32",
+          "url": "https://shop.mango.com/gb/en/p/women/bags/leather-bags/suede-bucket-bag/47061342/32/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043961/"
+        },
+        {
+          "name": "Faux leather ankle boot with block heel",
+          "image": "https://media.mango.com/is/image/punto/37005996-99-900?wid=1024",
+          "productNumber": "37005996",
+          "baseCode": "37005996",
+          "globalCode": "37005996",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/faux-leather-ankle-boot-with-block-heel/37005996/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043296/"
+        }
+      ],
+      "baseCode": "47071539",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
         "name": "Pocket cotton T-shirt",
         "image": "https://media.mango.com/is/image/punto/47001429-11-002?wid=1024",
         "productNumber": "47001429",
@@ -15357,6 +15571,50 @@
         }
       ],
       "baseCode": "47011460",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Double-breasted pinstripe blazer",
+        "image": "https://media.mango.com/is/image/punto/47051543-56-002?wid=1024",
+        "productNumber": "47051543",
+        "baseCode": "47051543",
+        "globalCode": "47051543",
+        "colorId": "56",
+        "url": "https://shop.mango.com/gb/en/p/women/blazers/plus-sizes/double-breasted-pinstripe-blazer/47051543/56/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "47031544",
+            "colorId": "56"
+          },
+          {
+            "productNumber": "47011450",
+            "colorId": "05"
+          },
+          {
+            "productNumber": "47051421",
+            "colorId": "92"
+          },
+          {
+            "productNumber": "47002413",
+            "colorId": "32"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044272/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Shopper bag with buckle detail",
+          "image": "https://media.mango.com/is/image/punto/47051421-92-900?wid=1024",
+          "productNumber": "47051421",
+          "baseCode": "47051421",
+          "globalCode": "47051421",
+          "colorId": "92",
+          "url": "https://shop.mango.com/gb/en/p/women/bags/shoppers/shopper-bag-with-buckle-detail/47051421/92/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW044479/"
+        }
+      ],
+      "baseCode": "47051543",
       "hasJapanRelations": true
     },
     {
@@ -15684,16 +15942,6 @@
           "colorId": "92",
           "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/pointed-toe-court-shoe-in-leather-effect/37045980/92/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043368/"
-        },
-        {
-          "name": "Oval shoulder bag",
-          "image": "https://media.mango.com/is/image/punto/47011355-78-900?wid=1024",
-          "productNumber": "47011355",
-          "baseCode": "47011355",
-          "globalCode": "47011355",
-          "colorId": "78",
-          "url": "https://shop.mango.com/gb/en/p/women/bags/shoulder/oval-shoulder-bag/47011355/78/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW044090/"
         }
       ],
       "baseCode": "47061409",
@@ -15990,16 +16238,6 @@
           "colorId": "05",
           "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/blouses/high-neck-semi-transparent-blouse/27075844/05/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040772/"
-        },
-        {
-          "name": "Suede bucket bag",
-          "image": "https://media.mango.com/is/image/punto/47061342-32-900?wid=1024",
-          "productNumber": "47061342",
-          "baseCode": "47061342",
-          "globalCode": "47061342",
-          "colorId": "32",
-          "url": "https://shop.mango.com/gb/en/p/women/bags/leather-bags/suede-bucket-bag/47061342/32/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043961/"
         }
       ],
       "baseCode": "47051539",
@@ -16257,50 +16495,6 @@
         }
       ],
       "baseCode": "47021438",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Knitted braided cardigan",
-        "image": "https://media.mango.com/is/image/punto/47061377-50-002?wid=1024",
-        "productNumber": "47061377",
-        "baseCode": "47061377",
-        "globalCode": "47061377",
-        "colorId": "50",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/knitted-braided-cardigan/47061377/50/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37046368",
-            "colorId": "01"
-          },
-          {
-            "productNumber": "37035853",
-            "colorId": "TM"
-          },
-          {
-            "productNumber": "37007943",
-            "colorId": "32"
-          },
-          {
-            "productNumber": "37034092",
-            "colorId": "78"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044100/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Fitted cotton shirt",
-          "image": "https://media.mango.com/is/image/punto/37046368-01-900?wid=1024",
-          "productNumber": "37046368",
-          "baseCode": "37046368",
-          "globalCode": "37046368",
-          "colorId": "01",
-          "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/fitted-cotton-shirt/37046368/01/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043037/"
-        }
-      ],
-      "baseCode": "47061377",
       "hasJapanRelations": true
     },
     {
@@ -16567,50 +16761,6 @@
         }
       ],
       "baseCode": "47041352",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "High-waist suits trousers",
-        "image": "https://media.mango.com/is/image/punto/47091456-99-002?wid=1024",
-        "productNumber": "47091456",
-        "baseCode": "47091456",
-        "globalCode": "47091456",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/trousers/plus-sizes/high-waist-suits-trousers/47091456/99/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47081456",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37007813",
-            "colorId": "05"
-          },
-          {
-            "productNumber": "37049141",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37059139",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044018/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Turtleneck ribbed sweater",
-          "image": "https://media.mango.com/is/image/punto/37007813-05-900?wid=1024",
-          "productNumber": "37007813",
-          "baseCode": "37007813",
-          "globalCode": "37007813",
-          "colorId": "05",
-          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/turtleneck-ribbed-sweater/37007813/05/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043711/"
-        }
-      ],
-      "baseCode": "47091456",
       "hasJapanRelations": true
     },
     {
@@ -16924,16 +17074,6 @@
           "colorId": "76",
           "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/perkins-neck-sweater-with-button/47001460/76/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044513/"
-        },
-        {
-          "name": "Block-heel ankle boots",
-          "image": "https://media.mango.com/is/image/punto/47001346-99-900?wid=1024",
-          "productNumber": "47001346",
-          "baseCode": "47001346",
-          "globalCode": "47001346",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/block-heel-ankle-boots/47001346/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW044052/"
         }
       ],
       "baseCode": "47081467",
@@ -19457,6 +19597,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043422/"
       },
       "relatedGlobal": [
+        {
+          "name": "Wide-leg patch pocket jeans",
+          "image": "https://media.mango.com/is/image/punto/47011351-TS-900?wid=1024",
+          "productNumber": "47011351",
+          "baseCode": "47011351",
+          "globalCode": "47011351",
+          "colorId": "TS",
+          "url": "https://shop.mango.com/gb/en/p/women/jeans/plus-sizes/wide-leg-patch-pocket-jeans/47011351/TS/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044534/"
+        },
         {
           "name": "Studded ballet flats",
           "image": "https://media.mango.com/is/image/punto/37034101-01-900?wid=1024",
