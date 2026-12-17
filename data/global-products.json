@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:10:44.267Z",
+  "updatedAt": "2026-12-17T01:03:58.146Z",
   "products": [
     {
       "name": "Asymmetric A-line skirt - Women",
@@ -15612,50 +15612,6 @@
     },
     {
       "main": {
-        "name": "Turtleneck cardigan with zip",
-        "image": "https://media.mango.com/is/image/punto/47041445-92-002?wid=1024",
-        "productNumber": "47041445",
-        "baseCode": "47041445",
-        "globalCode": "47041445",
-        "colorId": "92",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/turtleneck-cardigan-with-zip/47041445/92/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37047787",
-            "colorId": "65"
-          },
-          {
-            "productNumber": "37027792",
-            "colorId": "TO"
-          },
-          {
-            "productNumber": "37024095",
-            "colorId": "CG"
-          },
-          {
-            "productNumber": "47011355",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044313/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Marl high-neck cardigan",
-          "image": "https://media.mango.com/is/image/punto/37047787-65-900?wid=1024",
-          "productNumber": "37047787",
-          "baseCode": "37047787",
-          "globalCode": "37047787",
-          "colorId": "65",
-          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/marl-high-neck-cardigan/37047787/65/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043718/"
-        }
-      ],
-      "baseCode": "47041445",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Asymmetric colour-block knit jumpsuit",
         "image": "https://media.mango.com/is/image/punto/47041440-95-002?wid=1024",
         "productNumber": "47041440",
@@ -21766,6 +21722,50 @@
         }
       ],
       "baseCode": "37024467",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Leather jacket with worn effect",
+        "image": "https://media.mango.com/is/image/punto/37054777-30-002?wid=1024",
+        "productNumber": "37054777",
+        "baseCode": "37054777",
+        "globalCode": "37054777",
+        "colorId": "30",
+        "url": "https://shop.mango.com/gb/en/p/women/jackets/leather/leather-jacket-with-worn-effect/37054777/30/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37054115",
+            "colorId": "92"
+          },
+          {
+            "productNumber": "37051471",
+            "colorId": "01"
+          },
+          {
+            "productNumber": "37093877",
+            "colorId": "05"
+          },
+          {
+            "productNumber": "37052541",
+            "colorId": "99"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042442/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Oversized T-shirt with stitching detail",
+          "image": "https://media.mango.com/is/image/punto/37054115-92-900?wid=1024",
+          "productNumber": "37054115",
+          "baseCode": "37054115",
+          "globalCode": "37054115",
+          "colorId": "92",
+          "url": "https://shop.mango.com/gb/en/p/women/t-shirts/basics/oversized-t-shirt-with-stitching-detail/37054115/92/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042519/"
+        }
+      ],
+      "baseCode": "37054777",
       "hasJapanRelations": true
     },
     {

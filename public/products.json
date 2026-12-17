@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:10:39.304Z",
+  "updatedAt": "2026-12-17T01:03:53.193Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -244,17 +244,17 @@
       "relatedNames": []
     },
     {
-      "name": "トップス .-- RIGA （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041352_1_l.jpg",
-      "productNumber": "MA1658EW041352",
-      "brandItemNumber": "27019059 99 色 ブラック（99）",
+      "name": "トップス .-- RIGA （レッド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041351_1_l.jpg",
+      "productNumber": "MA1658EW041351",
+      "brandItemNumber": "27019059 70 色 レッド（70）",
       "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041352/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041351/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "RIGA",
       "relatedNames": [
-        "パンツ .-- RIGA （ブラック）"
+        "パンツ .-- RIGA （レッド）"
       ]
     },
     {
@@ -1745,6 +1745,30 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "KIKA",
+      "relatedNames": []
+    },
+    {
+      "name": "セーター .-- SEQUIN （パステルブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041030_1_l.jpg",
+      "productNumber": "MA1658EW041030",
+      "brandItemNumber": "27067140 50 色 パステルブルー（50）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041030/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SEQUIN",
+      "relatedNames": []
+    },
+    {
+      "name": "トップス .-- SEQUIN （パステルブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041102_1_l.jpg",
+      "productNumber": "MA1658EW041102",
+      "brandItemNumber": "27007145 50 色 パステルブルー（50）",
+      "brandItemFirstDigit": "2",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041102/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "SEQUIN",
       "relatedNames": []
     },
     {
@@ -4170,6 +4194,18 @@
       "relatedNames": []
     },
     {
+      "name": "シャツ .-- REGU （ピンク）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042790_1_l.jpg",
+      "productNumber": "MA1658EW042790",
+      "brandItemNumber": "37095852 85 色 ピンク（85）",
+      "brandItemFirstDigit": "3",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042790/",
+      "brandCode": "MA1658",
+      "brandName": "MANGO",
+      "englishKey": "REGU",
+      "relatedNames": []
+    },
+    {
       "name": "シャツ .-- IDEALE （ナチュラルホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042635_1_l.jpg",
       "productNumber": "MA1658EW042635",
@@ -4802,30 +4838,6 @@
       "relatedNames": [
         "ジーンズ .-- EMILY （オープンブルー）"
       ]
-    },
-    {
-      "name": "ワンピース .-- ALEGRA （レッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW042960_1_l.jpg",
-      "productNumber": "MA1658EW042960",
-      "brandItemNumber": "37055875 70 色 レッド（70）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042960/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "ALEGRA",
-      "relatedNames": []
-    },
-    {
-      "name": "ドレス .-- ALEGRA （ブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043646_1_l.jpg",
-      "productNumber": "MA1658EW043646",
-      "brandItemNumber": "37067783 30 色 ブラウン（30）",
-      "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043646/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "ALEGRA",
-      "relatedNames": []
     },
     {
       "name": "ブレザー .-- PENCIL （ネイビーブルー）",
@@ -9277,5 +9289,5 @@
     "MA1658EW044362",
     "MA1658EW044519"
   ],
-  "scanned": 4388
+  "scanned": 4398
 }
