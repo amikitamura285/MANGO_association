@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:53:15.010Z",
+  "updatedAt": "2026-12-17T07:29:06.391Z",
   "products": [
     {
       "name": "Asymmetric A-line skirt - Women",
@@ -14729,56 +14729,6 @@
     },
     {
       "main": {
-        "name": "Wide-leg patch pocket jeans",
-        "image": "https://media.mango.com/is/image/punto/47001352-07-002?wid=1024",
-        "productNumber": "47001352",
-        "baseCode": "47001352",
-        "globalCode": "47001352",
-        "colorId": "07",
-        "url": "https://shop.mango.com/gb/en/p/women/jeans/wide-leg/wide-leg-patch-pocket-jeans/47001352/07/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47091361",
-            "colorId": "30"
-          },
-          {
-            "productNumber": "47071419",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37073883",
-            "colorId": "05"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044451/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Buckle handbag",
-          "image": "https://media.mango.com/is/image/punto/47071419-99-900?wid=1024",
-          "productNumber": "47071419",
-          "baseCode": "47071419",
-          "globalCode": "47071419",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/bags/handbags/buckle-handbag/47071419/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW044342/"
-        },
-        {
-          "name": "Buckle flat shoes",
-          "image": "https://media.mango.com/is/image/punto/37073883-05-900?wid=1024",
-          "productNumber": "37073883",
-          "baseCode": "37073883",
-          "globalCode": "37073883",
-          "colorId": "05",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/ballet-flats/buckle-flat-shoes/37073883/05/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042303/"
-        }
-      ],
-      "baseCode": "47001352",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Scalloped-trim knit cardigan - Women",
         "image": "https://media.mango.com/is/image/punto/47061463-02-002?wid=1024",
         "productNumber": "47061463",
@@ -15059,16 +15009,6 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044412/"
       },
       "relatedGlobal": [
-        {
-          "name": "Pleated suit trousers",
-          "image": "https://media.mango.com/is/image/punto/47092544-70-900?wid=1024",
-          "productNumber": "47092544",
-          "baseCode": "47092544",
-          "globalCode": "47092544",
-          "colorId": "70",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/smart/pleated-suit-trousers/47092544/70/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044492/"
-        },
         {
           "name": "Leather-effect belt with metal buckle",
           "image": "https://media.mango.com/is/image/punto/47031354-78-900?wid=1024",
@@ -16499,50 +16439,6 @@
     },
     {
       "main": {
-        "name": "Ruched mock-neck T-shirt",
-        "image": "https://media.mango.com/is/image/punto/47021440-56-002?wid=1024",
-        "productNumber": "47021440",
-        "baseCode": "47021440",
-        "globalCode": "47021440",
-        "colorId": "56",
-        "url": "https://shop.mango.com/gb/en/p/women/t-shirts/basics/ruched-mock-neck-t-shirt/47021440/56/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "47051339",
-            "colorId": "TO"
-          },
-          {
-            "productNumber": "37055999",
-            "colorId": "78"
-          },
-          {
-            "productNumber": "47021398",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37022542",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044077/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Mid-rise balloon jeans",
-          "image": "https://media.mango.com/is/image/punto/47051339-TO-900?wid=1024",
-          "productNumber": "47051339",
-          "baseCode": "47051339",
-          "globalCode": "47051339",
-          "colorId": "TO",
-          "url": "https://shop.mango.com/gb/en/p/women/jeans/balloon/mid-rise-balloon-jeans/47051339/TO/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044525/"
-        }
-      ],
-      "baseCode": "47021440",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Satin dress with lace trim - Women",
         "image": "https://media.mango.com/is/image/punto/47081351-56-002?wid=1024",
         "productNumber": "47081351",
@@ -17253,16 +17149,6 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043897/"
       },
       "relatedGlobal": [
-        {
-          "name": "High-waisted wide leg jeans with stitching",
-          "image": "https://media.mango.com/is/image/punto/47001362-99-900?wid=1024",
-          "productNumber": "47001362",
-          "baseCode": "47001362",
-          "globalCode": "47001362",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/jeans/plus-sizes/high-waisted-wide-leg-jeans-with-stitching/47001362/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044482/"
-        },
         {
           "name": "Shopper bag with padlock detail",
           "image": "https://media.mango.com/is/image/punto/37007945-99-900?wid=1024",
@@ -18271,50 +18157,6 @@
         }
       ],
       "baseCode": "37007802",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Semi-sheer lace blouse",
-        "image": "https://media.mango.com/is/image/punto/37027787-99-002?wid=1024",
-        "productNumber": "37027787",
-        "baseCode": "37027787",
-        "globalCode": "37027787",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/blouses/semi-sheer-lace-blouse/37027787/99/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37094109",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37007943",
-            "colorId": "32"
-          },
-          {
-            "productNumber": "37015850",
-            "colorId": "35"
-          },
-          {
-            "productNumber": "37036361",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043699/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Handmade wool jacket",
-          "image": "https://media.mango.com/is/image/punto/37015850-35-900?wid=1024",
-          "productNumber": "37015850",
-          "baseCode": "37015850",
-          "globalCode": "37015850",
-          "colorId": "35",
-          "url": "https://shop.mango.com/gb/en/p/women/jackets/cropped/handmade-wool-jacket/37015850/35/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042819/"
-        }
-      ],
-      "baseCode": "37027787",
       "hasJapanRelations": true
     },
     {
@@ -19597,16 +19439,6 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043422/"
       },
       "relatedGlobal": [
-        {
-          "name": "Wide-leg patch pocket jeans",
-          "image": "https://media.mango.com/is/image/punto/47011351-TS-900?wid=1024",
-          "productNumber": "47011351",
-          "baseCode": "47011351",
-          "globalCode": "47011351",
-          "colorId": "TS",
-          "url": "https://shop.mango.com/gb/en/p/women/jeans/plus-sizes/wide-leg-patch-pocket-jeans/47011351/TS/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044534/"
-        },
         {
           "name": "Studded ballet flats",
           "image": "https://media.mango.com/is/image/punto/37034101-01-900?wid=1024",
@@ -21327,6 +21159,50 @@
         }
       ],
       "baseCode": "37006010",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
+        "name": "Ribbed T-shirt with scalloped trim",
+        "image": "https://media.mango.com/is/image/punto/37035852-02-002?wid=1024",
+        "productNumber": "37035852",
+        "baseCode": "37035852",
+        "globalCode": "37035852",
+        "colorId": "02",
+        "url": "https://shop.mango.com/gb/en/p/women/t-shirts/basics/ribbed-t-shirt-with-scalloped-trim/37035852/02/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37024079",
+            "colorId": "TM"
+          },
+          {
+            "productNumber": "37073883",
+            "colorId": "05"
+          },
+          {
+            "productNumber": "37065864",
+            "colorId": "09"
+          },
+          {
+            "productNumber": "37004454",
+            "colorId": "OR"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042914/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Buckle flat shoes",
+          "image": "https://media.mango.com/is/image/punto/37073883-05-900?wid=1024",
+          "productNumber": "37073883",
+          "baseCode": "37073883",
+          "globalCode": "37073883",
+          "colorId": "05",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/ballet-flats/buckle-flat-shoes/37073883/05/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042303/"
+        }
+      ],
+      "baseCode": "37035852",
       "hasJapanRelations": true
     },
     {
