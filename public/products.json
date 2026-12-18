@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:58:54.210Z",
+  "updatedAt": "2026-12-18T22:58:06.423Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -1180,30 +1180,6 @@
       "relatedNames": []
     },
     {
-      "name": "ジーンズ .-- BLANCA （ダークブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040354_1_l.jpg",
-      "productNumber": "MA1658EW040354",
-      "brandItemNumber": "27004108 32 色 ダークブラウン（32）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040354/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BLANCA",
-      "relatedNames": []
-    },
-    {
-      "name": "シャツ .-- BLANCA （ナチュラルホワイト）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040759_1_l.jpg",
-      "productNumber": "MA1658EW040759",
-      "brandItemNumber": "27045827 2 色 ナチュラルホワイト（2）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040759/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "BLANCA",
-      "relatedNames": []
-    },
-    {
       "name": "ジーンズ .-- STUDS （ダークブラウン）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040355_1_l.jpg",
       "productNumber": "MA1658EW040355",
@@ -1252,12 +1228,12 @@
       "relatedNames": []
     },
     {
-      "name": "サンダル .-- SANDY （ナチュラルホワイト）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW040393_1_l.jpg",
-      "productNumber": "MA1658BW040393",
-      "brandItemNumber": "27085814 5 色 ナチュラルホワイト（5）",
+      "name": "サンダル .-- SANDY （ダークブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW040392_1_l.jpg",
+      "productNumber": "MA1658BW040392",
+      "brandItemNumber": "27085814 32 色 ダークブラウン（32）",
       "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW040393/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW040392/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "SANDY",
@@ -5209,32 +5185,30 @@
       ]
     },
     {
-      "name": "シャツ .-- STEPH （レッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043078_1_l.jpg",
-      "productNumber": "MA1658EW043078",
-      "brandItemNumber": "37086366 70 色 レッド（70）",
+      "name": "ブレザー .-- LEA （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043102_1_l.jpg",
+      "productNumber": "MA1658EW043102",
+      "brandItemNumber": "37086733 99 色 ブラック（99）",
       "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043078/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043102/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
-      "englishKey": "STEPH",
+      "englishKey": "LEA",
       "relatedNames": [
-        "パンツ .-- ALMOND （グレー）",
-        "ブレザー .-- ALMOND （グレー）"
+        "パンツ .-- PAPER （ブラック）"
       ]
     },
     {
-      "name": "シャツ .-- STEPH2 （パステルブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043091_1_l.jpg",
-      "productNumber": "MA1658EW043091",
-      "brandItemNumber": "37046367 50 色 パステルブルー（50）",
+      "name": "ショートブーツ .--LEA （ダークレッド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043292_1_l.jpg",
+      "productNumber": "MA1658BW043292",
+      "brandItemNumber": "37005994 78 色 ダークレッド（78）",
       "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043091/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043292/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
-      "englishKey": "STEPH",
-      "relatedNames": [],
-      "nameNote": "STEPH2"
+      "englishKey": "LEA",
+      "relatedNames": []
     },
     {
       "name": "スカーフ .--VIOLETA （ナチュラルホワイト）",
@@ -9384,5 +9358,5 @@
     "MA1658EW044198",
     "MA1658DW044460"
   ],
-  "scanned": 4449
+  "scanned": 4432
 }
