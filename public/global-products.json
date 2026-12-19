@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:58:11.197Z",
+  "updatedAt": "2026-12-19T22:13:36.031Z",
   "products": [
     {
       "name": "Asymmetric A-line skirt - Women",
@@ -17888,6 +17888,46 @@
     },
     {
       "main": {
+        "name": "Padded jacket with fur-effect collar",
+        "image": "https://media.mango.com/is/image/punto/37087938-08-002?wid=1024",
+        "productNumber": "37087938",
+        "baseCode": "37087938",
+        "globalCode": "37087938",
+        "colorId": "08",
+        "url": "https://shop.mango.com/gb/en/p/women/jackets/bombers/padded-jacket-with-fur-effect-collar/37087938/08/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "37087793",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37037935",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37007946",
+            "colorId": "30"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043781/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Devoré A-line skirt",
+          "image": "https://media.mango.com/is/image/punto/37087793-99-900?wid=1024",
+          "productNumber": "37087793",
+          "baseCode": "37087793",
+          "globalCode": "37087793",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/skirts/long/devore-a-line-skirt/37087793/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043088/"
+        }
+      ],
+      "baseCode": "37087938",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
         "name": "Cardigan detachable fur-effect collar",
         "image": "https://media.mango.com/is/image/punto/37027789-99-002?wid=1024",
         "productNumber": "37027789",
@@ -18251,6 +18291,16 @@
           "colorId": "99",
           "url": "https://shop.mango.com/gb/en/p/women/bags/shoppers/large-bucket-bag-buckle/37023318/99/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW042336/"
+        },
+        {
+          "name": "Kitten heel pointed-toe ankle boot",
+          "image": "https://media.mango.com/is/image/punto/37005995-99-900?wid=1024",
+          "productNumber": "37005995",
+          "baseCode": "37005995",
+          "globalCode": "37005995",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/kitten-heel-pointed-toe-ankle-boot/37005995/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043096/"
         }
       ],
       "baseCode": "37017794",
