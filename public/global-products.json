@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:13:36.031Z",
+  "updatedAt": "2026-12-20T22:28:08.428Z",
   "products": [
     {
       "name": "Asymmetric A-line skirt - Women",
@@ -14144,50 +14144,6 @@
     },
     {
       "main": {
-        "name": "High-waist flared jeans - Women",
-        "image": "https://media.mango.com/is/image/punto/47061487-DO-002?wid=1024",
-        "productNumber": "47061487",
-        "baseCode": "47061487",
-        "globalCode": "47061487",
-        "colorId": "DO",
-        "url": "https://shop.mango.com/gb/en/p/women/jeans/flare/high-waist-flared-jeans/47061487/DO/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37046367",
-            "colorId": "50"
-          },
-          {
-            "productNumber": "47041338",
-            "colorId": "78"
-          },
-          {
-            "productNumber": "27084788",
-            "colorId": "16"
-          },
-          {
-            "productNumber": "27051201",
-            "colorId": "32"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044488/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Straight poplin shirt",
-          "image": "https://media.mango.com/is/image/punto/37046367-50-900?wid=1024",
-          "productNumber": "37046367",
-          "baseCode": "37046367",
-          "globalCode": "37046367",
-          "colorId": "50",
-          "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/straight-poplin-shirt/37046367/50/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043091/"
-        }
-      ],
-      "baseCode": "47061487",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
         "name": "Catherin culotte high-rise jeans - Women",
         "image": "https://media.mango.com/is/image/punto/47001367-TS-002?wid=1024",
         "productNumber": "47001367",
@@ -16672,6 +16628,50 @@
     },
     {
       "main": {
+        "name": "Textured knit crew neck jumper - Women",
+        "image": "https://media.mango.com/is/image/punto/47001463-35-002?wid=1024",
+        "productNumber": "47001463",
+        "baseCode": "47001463",
+        "globalCode": "47001463",
+        "colorId": "35",
+        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/textured-knit-crew-neck-jumper/47001463/35/00",
+        "relatedProductNumbers": [
+          {
+            "productNumber": "47061487",
+            "colorId": "DO"
+          },
+          {
+            "productNumber": "47001364",
+            "colorId": "TS"
+          },
+          {
+            "productNumber": "47021400",
+            "colorId": "99"
+          },
+          {
+            "productNumber": "37094798",
+            "colorId": "99"
+          }
+        ],
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044147/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "High-waist flared jeans",
+          "image": "https://media.mango.com/is/image/punto/47061487-DO-900?wid=1024",
+          "productNumber": "47061487",
+          "baseCode": "47061487",
+          "globalCode": "47061487",
+          "colorId": "DO",
+          "url": "https://shop.mango.com/gb/en/p/women/jeans/flare/high-waist-flared-jeans/47061487/DO/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044488/"
+        }
+      ],
+      "baseCode": "47001463",
+      "hasJapanRelations": true
+    },
+    {
+      "main": {
         "name": "Cut-out dress with metallic buttons",
         "image": "https://media.mango.com/is/image/punto/47081532-99-002?wid=1024",
         "productNumber": "47081532",
@@ -17924,70 +17924,6 @@
         }
       ],
       "baseCode": "37087938",
-      "hasJapanRelations": true
-    },
-    {
-      "main": {
-        "name": "Cardigan detachable fur-effect collar",
-        "image": "https://media.mango.com/is/image/punto/37027789-99-002?wid=1024",
-        "productNumber": "37027789",
-        "baseCode": "37027789",
-        "globalCode": "37027789",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/cardigans/cardigan-detachable-fur-effect-collar/37027789/99/00",
-        "relatedProductNumbers": [
-          {
-            "productNumber": "37078271",
-            "colorId": "99"
-          },
-          {
-            "productNumber": "37077783",
-            "colorId": "92"
-          },
-          {
-            "productNumber": "37047924",
-            "colorId": "30"
-          },
-          {
-            "productNumber": "37012544",
-            "colorId": "99"
-          }
-        ],
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043773/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Slim-fit mid-rise trousers",
-          "image": "https://media.mango.com/is/image/punto/37078271-99-900?wid=1024",
-          "productNumber": "37078271",
-          "baseCode": "37078271",
-          "globalCode": "37078271",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/skinny/slim-fit-mid-rise-trousers/37078271/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043536/"
-        },
-        {
-          "name": "Patent heeled shoes",
-          "image": "https://media.mango.com/is/image/punto/37077783-92-900?wid=1024",
-          "productNumber": "37077783",
-          "baseCode": "37077783",
-          "globalCode": "37077783",
-          "colorId": "92",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/patent-heeled-shoes/37077783/92/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043678/"
-        },
-        {
-          "name": "Crystal clutch bag",
-          "image": "https://media.mango.com/is/image/punto/37047924-30-900?wid=1024",
-          "productNumber": "37047924",
-          "baseCode": "37047924",
-          "globalCode": "37047924",
-          "colorId": "30",
-          "url": "https://shop.mango.com/gb/en/p/women/bags/party/crystal-clutch-bag/37047924/30/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW043762/"
-        }
-      ],
-      "baseCode": "37027789",
       "hasJapanRelations": true
     },
     {
@@ -19607,6 +19543,16 @@
       },
       "relatedGlobal": [
         {
+          "name": "Patent heeled shoes",
+          "image": "https://media.mango.com/is/image/punto/37077783-92-900?wid=1024",
+          "productNumber": "37077783",
+          "baseCode": "37077783",
+          "globalCode": "37077783",
+          "colorId": "92",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/patent-heeled-shoes/37077783/92/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043678/"
+        },
+        {
           "name": "Straight-leg trousers with seam detail",
           "image": "https://media.mango.com/is/image/punto/37035883-92-900?wid=1024",
           "productNumber": "37035883",
@@ -20498,16 +20444,6 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042844/"
       },
       "relatedGlobal": [
-        {
-          "name": "High block-heel boot",
-          "image": "https://media.mango.com/is/image/punto/37055985-78-900?wid=1024",
-          "productNumber": "37055985",
-          "baseCode": "37055985",
-          "globalCode": "37055985",
-          "colorId": "78",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/boots-and-ankle-boots/high-block-heel-boot/37055985/78/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043366/"
-        },
         {
           "name": "Small split leather bag",
           "image": "https://media.mango.com/is/image/punto/37031350-32-900?wid=1024",

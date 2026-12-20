@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:13:31.023Z",
+  "updatedAt": "2026-12-20T22:28:03.495Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -1151,32 +1151,6 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "BANGKOK",
-      "relatedNames": []
-    },
-    {
-      "name": "セーター .-- CANNOLI （ブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW040322_1_l.jpg",
-      "productNumber": "MA1658EW040322",
-      "brandItemNumber": "27005829 17 色 ブラウン（17）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW040322/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "CANNOLI",
-      "relatedNames": [
-        "パンツ .-- SALSI （ブラウン）"
-      ]
-    },
-    {
-      "name": "ロングワンピース .-- CANNOLI （ダークレッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041170_1_l.jpg",
-      "productNumber": "MA1658EW041170",
-      "brandItemNumber": "27087152 78 色 ダークレッド（78）",
-      "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041170/",
-      "brandCode": "MA1658",
-      "brandName": "MANGO",
-      "englishKey": "CANNOLI",
       "relatedNames": []
     },
     {
@@ -5185,32 +5159,31 @@
       ]
     },
     {
-      "name": "シャツ .-- STEPH （レッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043078_1_l.jpg",
-      "productNumber": "MA1658EW043078",
-      "brandItemNumber": "37086366 70 色 レッド（70）",
+      "name": "ショートブーツ .-- NINA （ダークブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043098_1_l.jpg",
+      "productNumber": "MA1658BW043098",
+      "brandItemNumber": "37025987 32 色 ダークブラウン（32）",
       "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043078/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043098/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
-      "englishKey": "STEPH",
-      "relatedNames": [
-        "パンツ .-- ALMOND （グレー）",
-        "ブレザー .-- ALMOND （グレー）"
-      ]
+      "englishKey": "NINA",
+      "relatedNames": []
     },
     {
-      "name": "シャツ .-- STEPH2 （パステルブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW043091_1_l.jpg",
-      "productNumber": "MA1658EW043091",
-      "brandItemNumber": "37046367 50 色 パステルブルー（50）",
+      "name": "ショートブーツ .-- NINA1 （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043035_1_l.jpg",
+      "productNumber": "MA1658BW043035",
+      "brandItemNumber": "37015988 30 色 ブラウン（30）",
       "brandItemFirstDigit": "3",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043091/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043035/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
-      "englishKey": "STEPH",
-      "relatedNames": [],
-      "nameNote": "STEPH2"
+      "englishKey": "NINA",
+      "relatedNames": [
+        "ショートブーツ .-- NINA （ブラック）"
+      ],
+      "nameNote": "NINA1"
     },
     {
       "name": "スカーフ .--VIOLETA （ナチュラルホワイト）",
@@ -6933,8 +6906,41 @@
       ]
     }
   ],
-  "groups": [],
-  "newCount": 0,
+  "groups": [
+    {
+      "englishKey": "NINA",
+      "main": {
+        "name": "ショートブーツ .-- NINA （ダークブラウン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043098_1_l.jpg",
+        "productNumber": "MA1658BW043098",
+        "brandItemNumber": "37025987 32 色 ダークブラウン（32）",
+        "brandItemFirstDigit": "3",
+        "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043098/",
+        "brandCode": "MA1658",
+        "brandName": "MANGO",
+        "englishKey": "NINA",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "ショートブーツ .-- NINA1 （ブラウン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658BW043035_1_l.jpg",
+          "productNumber": "MA1658BW043035",
+          "brandItemNumber": "37015988 30 色 ブラウン（30）",
+          "brandItemFirstDigit": "3",
+          "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043035/",
+          "brandCode": "MA1658",
+          "brandName": "MANGO",
+          "englishKey": "NINA",
+          "relatedNames": [
+            "ショートブーツ .-- NINA （ブラック）"
+          ],
+          "nameNote": "NINA1"
+        }
+      ]
+    }
+  ],
+  "newCount": 1,
   "displayedMainProductNumbers": [
     "MA1658EW33440",
     "MA3878EC003099",
@@ -9358,7 +9364,8 @@
     "MA1658EW044543",
     "MA1658EW044184",
     "MA1658EW044198",
-    "MA1658DW044460"
+    "MA1658DW044460",
+    "MA1658BW043098"
   ],
-  "scanned": 4440
+  "scanned": 4408
 }
