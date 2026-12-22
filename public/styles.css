@@ -549,7 +549,7 @@ footer {
 .press-table a { text-decoration: none; }
 .press-table a:hover { text-decoration: underline; }
 .press-rank { color: var(--muted); font: 11px 'DM Mono', monospace; }
-.press-thumb { width: 44px; height: 62px; object-fit: cover; background: #f1efeb; }
+.press-thumb { width: 96px; max-width: none; height: 135px; object-fit: cover; background: #f1efeb; }
 .press-name { min-width: 180px; font-weight: 600; }
 .press-code { white-space: nowrap; font: 12px 'DM Mono', monospace; }
 .press-code span, .press-season { color: var(--muted); font-size: 12px; }
