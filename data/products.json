@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:20:22.037Z",
+  "updatedAt": "2026-12-23T23:58:18.191Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -1811,12 +1811,12 @@
       "relatedNames": []
     },
     {
-      "name": "トップス .-- SOFIA （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041052_1_l.jpg",
-      "productNumber": "MA1658EW041052",
-      "brandItemNumber": "27047141 99 色 ブラック（99）",
+      "name": "トップス .-- SOFIA （ミディアムブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/MA/MA1658EW041053_1_l.jpg",
+      "productNumber": "MA1658EW041053",
+      "brandItemNumber": "27047141 35 色 ミディアムブラウン（35）",
       "brandItemFirstDigit": "2",
-      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041052/",
+      "url": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041053/",
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "SOFIA",
@@ -6837,7 +6837,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "IDEALE",
-      "relatedNames": []
+      "relatedNames": [
+        "プレーンパンプス .-- RUMBA （ナチュラルホワイト）"
+      ]
     },
     {
       "name": "ハンドバッグ .-- MCH VOILA （ブラック）",
@@ -9435,5 +9437,5 @@
     "MA1658BW043098",
     "MA1658EW040319"
   ],
-  "scanned": 4373
+  "scanned": 4369
 }
