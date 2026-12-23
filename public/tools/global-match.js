@@ -2,6 +2,8 @@
   if (typeof module === "object" && module.exports) module.exports = factory();
   else root.GlobalMatch = factory();
 })(typeof self !== "undefined" ? self : this, function () {
+  const MAX_CHECK_TOKENS = 16;
+
   function normalizeComparisonName(value) {
     return String(value || "").toUpperCase().replace(/[^A-Z0-9]+/g, " ").replace(/\s+/g, " ").trim();
   }
@@ -95,7 +97,7 @@
     const serial = (entry) => Number(((entry.main.japanUrl || "").match(/(\d+)\/?$/) || [])[1]) || 0;
     matches.sort((a, b) => serial(b) - serial(a));
 
-    // 代表の色どうしは、同じページ内で先に表示した商品(メイン/候補とも)を後のグループに出さない。
+    // 代表の色どうしは、まず、同じページ内で先に表示した商品(メイン/候補とも)を後のグループに出さない。
     // 色違いは、ほかのグループに出ている商品でも、組み合わせがまだ出ていなければ出す(出さないと、その色だけ関連付けが漏れる)
     const shown = new Set();
     const shownPairs = new Set();
@@ -116,6 +118,22 @@
     }
     for (const entry of matches.filter((item) => item.main.variant)) {
       add(entry, entry.relatedGlobal.filter((candidate) => !shownPairs.has(pairKey(entry.main, candidate))));
+    }
+    // 上の整理でどの行にも出なくなった代表の色も、最後に行として出す(相手の商品は、ほかの行と重なってよい)
+    const visible = new Set(uniqueMatches.flatMap((entry) => [entry.main, ...entry.relatedGlobal].map(keyOf)));
+    for (const entry of matches.filter((item) => !item.main.variant && !visible.has(keyOf(item.main)))) {
+      add(entry, entry.relatedGlobal.filter((candidate) => !shownPairs.has(pairKey(entry.main, candidate))));
+    }
+    // 「確認済」は、品番ごとに関連商品16個分までしか保存できない(app.js の tokensToKey、中継サーバーの上限)。
+    // 超えると、確認済にした色が未確認に戻るため、候補がいちばん多い色の末尾から減らして収める
+    const byCode = new Map();
+    for (const entry of uniqueMatches) byCode.set(entry.baseCode, [...(byCode.get(entry.baseCode) || []), entry]);
+    for (const entries of byCode.values()) {
+      while (entries.reduce((sum, entry) => sum + entry.relatedGlobal.length, 0) > MAX_CHECK_TOKENS) {
+        const longest = entries.reduce((a, b) => (b.relatedGlobal.length > a.relatedGlobal.length ? b : a));
+        if (longest.relatedGlobal.length <= 1) break;
+        longest.relatedGlobal = longest.relatedGlobal.slice(0, -1);
+      }
     }
     uniqueMatches.sort((a, b) => serial(b) - serial(a));
 
