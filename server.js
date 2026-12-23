@@ -642,6 +642,7 @@ async function crawl() {
     }
     await fs.writeFile(VARIATIONS_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), variations }), "utf8");
     const eligibleProducts = representativeProducts(products);
+    const eligibleCodes = new Set(eligibleProducts.map((product) => product.productNumber));
     console.log(`Name variants merged into groups: ${canonicalizeNameVariants(eligibleProducts)}`);
     const eligibleGroups = new Map();
     for (const product of eligibleProducts) {
@@ -698,8 +699,12 @@ async function crawl() {
     await fs.writeFile(path.join(ROOT, "public", "products.json"), JSON.stringify(result, null, 2), "utf8");
     await fs.writeFile(path.join(ROOT, "public", "japan-index.json"), JSON.stringify({
       updatedAt: result.updatedAt,
-      products: eligibleProducts.map(({ name, productNumber, brandItemNumber, url, relatedNames }) =>
-        ({ name, productNumber, brandItemNumber, url, relatedNames }))
+      // グローバル関連付けは色ごとに照合するため、まとめた色違いも variant の印を付けて残す
+      products: [...eligibleProducts, ...products.filter((product) => !eligibleCodes.has(product.productNumber))]
+        .map(({ name, productNumber, brandItemNumber, url, relatedNames }) => ({
+          name, productNumber, brandItemNumber, url, relatedNames,
+          ...(eligibleCodes.has(productNumber) ? {} : { variant: true })
+        }))
     }), "utf8");
     await crawlGlobalProducts(eligibleProducts);
     crawlState = { ...crawlState, status: "idle", finishedAt: new Date().toISOString(), count: matched.length };

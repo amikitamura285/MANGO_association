@@ -58,16 +58,39 @@ function getJapanUrl(product) {
 
 // グローバルの確認済は、確認した時点の関連商品(商品ごとの短い印)を一緒に覚える。
 // いまの関連商品が、確認した時点の中に全部入っていれば、確認済のまま。新しい関連商品が加わったときだけ、未確認に戻る(減っただけでは戻らない)
-function candidateToken(item) {
-  const text = `${item.productNumber}:${item.colorId}`;
+function shortHash(text) {
   let hash = 0;
   for (let i = 0; i < text.length; i += 1) hash = (hash * 31 + text.charCodeAt(i)) >>> 0;
   return hash.toString(36).padStart(4, "0").slice(-4);
 }
 
+const candidateToken = (item) => shortHash(`${item.productNumber}:${item.colorId}`);
+const colorToken = (main, item) => shortHash(`${main.colorId}>${item.productNumber}:${item.colorId}`);
+
+// 確認済は品番(8桁)ごとに1件だけ保存できる。同じ品番の色違いは、印に色を混ぜて区別する。
+// 代表の色は、これまでの印をそのまま使う(今までの確認済を引き継ぐため)
+function rowTokens(row) {
+  return [...new Set((row.related || []).map((item) => (row.main.variant ? colorToken(row.main, item) : candidateToken(item))))];
+}
+
+function savedTokens(code) {
+  return new Set(globalKeysForMain(code).filter((key) => key[8] === "~").flatMap((key) => key.slice(9).match(/.{4}/g) || []));
+}
+
+const sameCodeRows = (row) => state.globalRows.filter((other) => other !== row && other.main.productNumber === row.main.productNumber);
+
+const tokensToKey = (code, tokens) => `${code}~${[...new Set(tokens)].slice(0, 16).sort().join("")}`;
+
+// この商品を確認済にしたときに保存する内容。同じ品番の、ほかの色の確認済も残す
 function globalCheckKey(row) {
-  const tokens = [...new Set((row.related || []).map(candidateToken))].sort().slice(0, 16);
-  return `${row.main.productNumber}~${tokens.join("")}`;
+  const code = row.main.productNumber;
+  return tokensToKey(code, [...rowTokens(row), ...sameCodeRows(row).filter(isGlobalRowChecked).flatMap(rowTokens), ...savedTokens(code)]);
+}
+
+// 確認済を外したあとに残す内容(ほかの色の確認済)。無ければ空
+function globalKeyWithout(row) {
+  const rest = sameCodeRows(row).filter(isGlobalRowChecked).flatMap(rowTokens);
+  return rest.length ? tokensToKey(row.main.productNumber, rest) : "";
 }
 
 // 昔の形式(関連商品の内容を1つの印にまとめたもの)。内容がまったく同じときだけ、確認済として扱う
@@ -83,14 +106,21 @@ function globalKeysForMain(code) {
 }
 
 function isGlobalRowChecked(row) {
+  if (!row.main.variant && state.globalChecked.has(legacyGlobalKey(row))) return true;
+  const saved = savedTokens(row.main.productNumber);
+  return saved.size > 0 && (row.related || []).every((item) => saved.has(colorToken(row.main, item)) || (!row.main.variant && saved.has(candidateToken(item))));
+}
+
+// 以前に確認済にしたが、新しい関連商品が加わって未確認に戻ったものか(ほかの色を確認済にしただけのときは、含めない)
+function wasGlobalRowChecked(row) {
   const code = row.main.productNumber;
-  if (state.globalChecked.has(legacyGlobalKey(row))) return true;
-  const now = new Set((row.related || []).map(candidateToken));
-  return globalKeysForMain(code).some((key) => {
-    if (key[8] !== "~") return false;
-    const saved = new Set(key.slice(9).match(/.{4}/g) || []);
-    return [...now].every((token) => saved.has(token));
-  });
+  const keys = globalKeysForMain(code);
+  if (!keys.length) return false;
+  const saved = savedTokens(code);
+  if (row.main.variant) return rowTokens(row).some((token) => saved.has(token));
+  if (keys.some((key) => key[8] !== "~")) return true;
+  const others = new Set(sameCodeRows(row).flatMap(rowTokens));
+  return [...saved].some((token) => !others.has(token));
 }
 
 function renderProductCards(containerSelector, groups, compact, scope = "main") {
@@ -120,11 +150,11 @@ function renderProductCards(containerSelector, groups, compact, scope = "main") 
   `;
   };
 
-  container.innerHTML = groups.map((group) => {
+  container.innerHTML = groups.map((group, groupIndex) => {
     const main = group.main || group.japanese || group;
     const related = Array.isArray(group.related) ? group.related : (Array.isArray(group.global) ? group.global : []);
-    const checkKey = scope === "global" ? globalCheckKey({ main, related }) : main.productNumber;
-    const isChecked = scope === "global" ? isGlobalRowChecked({ main, related }) : isGroupChecked(group);
+    const checkKey = main.productNumber;
+    const isChecked = scope === "global" ? isGlobalRowChecked(group) : isGroupChecked(group);
 
     return `
       <section class="product-group">
@@ -132,7 +162,7 @@ function renderProductCards(containerSelector, groups, compact, scope = "main") 
           ${renderImage(main, false)}
           ${group.changed ? '<p class="changed-note">確認済でしたが、新しい関連商品が加わったため、戻りました</p>' : ""}
           <label class="check-toggle">
-            <input type="checkbox" data-product-number="${escapeHtml(checkKey || "")}" ${isChecked ? "checked" : ""}>
+            <input type="checkbox" data-group-index="${groupIndex}" data-product-number="${escapeHtml(checkKey || "")}" ${isChecked ? "checked" : ""}>
             <span>確認済</span>
           </label>
         </article>
@@ -149,19 +179,21 @@ function renderProductCards(containerSelector, groups, compact, scope = "main") 
       const productNumber = target.dataset.productNumber;
       if (!productNumber) return;
       // 関連付けページでは、そのとき並んでいた関連アイテムもまとめて確認済にする(あとから加わったアイテムだけが、再び出るようにするため)
-      const group = scope === "global" ? null : groups.find((entry) => entry.main.productNumber === productNumber);
-      const members = scope === "global"
-        ? (target.checked ? [productNumber] : globalKeysForMain(productNumber.slice(0, 8)))
-        : [productNumber, ...(group ? group.related.map((item) => item.productNumber).filter(Boolean) : [])];
-      if (scope === "global" && target.checked) globalKeysForMain(productNumber.slice(0, 8)).forEach((key) => checkedSet.delete(key));
-      members.forEach((code) => { if (target.checked) checkedSet.add(code); else checkedSet.delete(code); });
       if (scope === "global") {
+        const row = groups[Number(target.dataset.groupIndex)];
+        const oldKeys = globalKeysForMain(productNumber);
+        const nextKey = target.checked ? globalCheckKey(row) : globalKeyWithout(row);
+        oldKeys.forEach((key) => checkedSet.delete(key));
+        if (nextKey) checkedSet.add(nextKey);
         renderGlobalRows();
-        saveChecked("global", members, target.checked);
-      } else {
-        renderMainProducts();
-        saveChecked("relation", members, target.checked);
+        saveChecked("global", nextKey ? [nextKey] : oldKeys, Boolean(nextKey));
+        return;
       }
+      const group = groups.find((entry) => entry.main.productNumber === productNumber);
+      const members = [productNumber, ...(group ? group.related.map((item) => item.productNumber).filter(Boolean) : [])];
+      members.forEach((code) => { if (target.checked) checkedSet.add(code); else checkedSet.delete(code); });
+      renderMainProducts();
+      saveChecked("relation", members, target.checked);
     });
   });
 }
@@ -278,7 +310,7 @@ function renderGlobalData(data) {
 
   state.globalRows = rows;
   $("#globalUpdatedAt").textContent = data.updatedAt ? new Intl.DateTimeFormat("ja-JP", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }).format(new Date(data.updatedAt)) : "—";
-  $("#globalScannedCount").textContent = (data.products || []).length ? `${(data.products || []).length} GLOBAL PRODUCTS` : "";
+  $("#globalScannedCount").textContent = data.productCount ? `${data.productCount} GLOBAL PRODUCTS` : "";
   renderGlobalRows();
 }
 
@@ -288,8 +320,8 @@ async function upgradeLegacyGlobalChecks() {
   if (globalUpgradeDone || !state.globalRows.length || !checkedSeq.global.applied) return;
   globalUpgradeDone = true;
   const keys = state.globalRows
-    .filter((row) => state.globalChecked.has(legacyGlobalKey(row)) && !globalKeysForMain(row.main.productNumber).some((key) => key[8] === "~"))
-    .map(globalCheckKey);
+    .filter((row) => !row.main.variant && state.globalChecked.has(legacyGlobalKey(row)) && !globalKeysForMain(row.main.productNumber).some((key) => key[8] === "~"))
+    .map((row) => globalCheckKey(row));
   if (!keys.length) return;
   try {
     const list = await relayChecked("global", { action: "check", productNumbers: keys, checked: true });
@@ -306,8 +338,8 @@ function renderGlobalRows() {
   const activeRows = rows.filter((row) => !isGlobalRowChecked(row));
   const checkedRows = rows.filter((row) => isGlobalRowChecked(row));
   // 以前に確認済にした商品で、関連商品の内容が変わって未確認に戻ったものには、印を付ける
-  const checkedCodes = new Set([...state.globalChecked].map((key) => key.slice(0, 8)));
-  activeRows.forEach((row) => { row.changed = checkedCodes.has(row.main.productNumber); });
+  rows.forEach((row) => { row.changed = false; });
+  activeRows.forEach((row) => { row.changed = wasGlobalRowChecked(row); });
   $("#globalProductCount").textContent = String(activeRows.length).padStart(2, "0");
   renderProductCards("#globalProductGrid", activeRows, true, "global");
   syncCheckedSection("global", "#globalCheckedBody", "#globalCheckedProductGrid", "#globalCheckedToggle", checkedRows, true, "global");

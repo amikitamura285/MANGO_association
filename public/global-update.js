@@ -55,16 +55,14 @@
   async function handleRaw(raw) {
     const candidateCount = Object.values(raw.candidates || {}).filter(Boolean).length;
     const counts = `収集 商品${(raw.products || []).length}件 / 関連候補${candidateCount}件`;
-    setStatus(`${clock()} 収集完了(${counts})。日本商品と照合しています…`);
-    const result = GlobalMatch.buildGlobalResult(raw, await loadJapanProducts());
-    const found = `${counts} / 一致${result.matches.length}件`;
-    if (!result.matches.length) {
-      setStatus(`${clock()} ${found}。一致が0件だったため、既存データを守るため反映しませんでした。`, true);
+    setStatus(`${clock()} 収集完了(${counts})。公開サイトへの保存を準備しています…`);
+    const found = counts;
+    if (!(raw.products || []).length) {
+      setStatus(`${clock()} ${found}。商品が0件だったため、既存データを守るため反映しませんでした。`, true);
       return;
     }
-    renderGlobalData(result);
     if (!RELAY_URL) {
-      setStatus(`${clock()} ${found}。公開サイトへの保存先が未設定のため、この画面だけの表示です。`);
+      setStatus(`${clock()} ${found}。公開サイトへの保存先が未設定のため、反映できません。`);
       return;
     }
     setStatus(`${clock()} ${found}。公開サイトに保存しています…`);
@@ -85,32 +83,19 @@
         }
       }
     } catch (error) {
-      setStatus(`${clock()} ${found}。画面には表示しましたが、公開サイトへの保存に失敗しました: ${error.message}`, true);
+      setStatus(`${clock()} ${found}。公開サイトへの保存に失敗しました: ${error.message}`, true);
       return;
     }
-    setStatus(`【完了】${clock()} すべて完了しました。${found}。公開サイトへの反映には数分かかります(LAST UPDATEDはそのとき更新されます)。`);
+    setStatus(`【完了】${clock()} すべて完了しました。${found}。いままでの収集分に足して照合し直します。数分後にページを再読み込みすると反映されます。`);
   }
 
+  // 何を収集するかは collect-global.js が決める。ここでは、日本の商品一覧と、収集済みの色の一覧を渡すだけ
   async function buildContext() {
-    const [previous, japanProducts] = await Promise.all([
-      fetch(`${dataPathPrefix}global-products.json?v=${Date.now()}`, { cache: "no-store" }).then((response) => (response.ok ? response.json() : null)).catch(() => null),
+    const [coverage, japanProducts] = await Promise.all([
+      fetch(`${dataPathPrefix}global-coverage.json?v=${Date.now()}`, { cache: "no-store" }).then((response) => (response.ok ? response.json() : null)).catch(() => null),
       loadJapanProducts()
     ]);
-    const knownCandidates = {};
-    for (const entry of (previous && previous.matches) || []) {
-      for (const candidate of entry.relatedGlobal || []) knownCandidates[`${candidate.productNumber}:${candidate.colorId}`] = candidate;
-    }
-    const seenCodes = new Set();
-    const japanTargets = [];
-    const serial = (item) => Number((String(item.productNumber || "").match(/(\d+)$/) || [])[1]) || 0;
-    for (const item of [...japanProducts].sort((a, b) => serial(b) - serial(a))) {
-      if ((item.relatedNames || []).length) continue;
-      const brand = String(item.brandItemNumber || "").match(/(\d{8})\s+([A-Za-z0-9]+)/);
-      if (!brand || seenCodes.has(brand[1])) continue;
-      seenCodes.add(brand[1]);
-      japanTargets.push({ code: brand[1], color: brand[2] });
-    }
-    return { knownProducts: (previous && previous.products) || [], knownCandidates, japanTargets };
+    return { coverage, japanProducts };
   }
 
   window.addEventListener("message", (event) => {

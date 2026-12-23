@@ -186,7 +186,7 @@
     if (!data) throw new Error("日本の商品データを読み込めませんでした。少し待ってから、もう一度「次の写真を探す」を押してください。");
     // 商品番号は新しい商品ほど大きいため、降順に並べて新着から順に使う
     modelPool = (data.products || [])
-      .filter((item) => MODEL_PATTERN.test(item.name || "") && /^[A-Z]{2}[A-Za-z0-9]+$/.test(item.productNumber || ""))
+      .filter((item) => !item.variant && MODEL_PATTERN.test(item.name || "") && /^[A-Z]{2}[A-Za-z0-9]+$/.test(item.productNumber || ""))
       .sort((x, y) => productSerial(y) - productSerial(x));
     return modelPool;
   }

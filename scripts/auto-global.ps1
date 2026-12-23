@@ -4,13 +4,13 @@
 # Messages are ASCII on purpose (Windows PowerShell 5.1 misreads BOM-less UTF-8).
 param(
   [switch]$DryRun,   # collect only; save raw JSON next to the log and do not publish
-  [switch]$Force     # run even if a run already succeeded today
+  [switch]$Force,    # run even if a run already succeeded today
+  [string]$SiteBase = "https://amikitamura285.github.io/MANGO_association/"   # change only to test local files
 )
 
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$SiteBase = "https://amikitamura285.github.io/MANGO_association/"
 $RelayUrl = "https://script.google.com/macros/s/AKfycbxqxYvg2SIIEoEsvY4I0Ehly-eD_B3Thmu5PQvstHRFerVDgUOlievb-AsPgjDjlrCuxQ/exec"
 $StartUrl = "https://shop.mango.com/gb/en/c/women/new-now/56b5c5ed"
 $Port = 9223
@@ -94,23 +94,7 @@ $StubJs = @'
   window.__auto = state;
   function buildContext() {
     const src = window.__ctxSrc || {};
-    const previous = src.previous || null;
-    const japan = (src.japan && src.japan.products) || [];
-    const knownCandidates = {};
-    for (const entry of (previous && previous.matches) || []) {
-      for (const candidate of entry.relatedGlobal || []) knownCandidates[candidate.productNumber + ":" + candidate.colorId] = candidate;
-    }
-    const seenCodes = new Set();
-    const japanTargets = [];
-    const serial = (item) => Number((String(item.productNumber || "").match(/(\d+)$/) || [])[1]) || 0;
-    for (const item of [...japan].sort((a, b) => serial(b) - serial(a))) {
-      if ((item.relatedNames || []).length) continue;
-      const brand = String(item.brandItemNumber || "").match(/(\d{8})\s+([A-Za-z0-9]+)/);
-      if (!brand || seenCodes.has(brand[1])) continue;
-      seenCodes.add(brand[1]);
-      japanTargets.push({ code: brand[1], color: brand[2] });
-    }
-    return { knownProducts: (previous && previous.products) || [], knownCandidates, japanTargets };
+    return { coverage: src.coverage || null, japanProducts: (src.japan && src.japan.products) || [] };
   }
   const opener = {
     focus() {},
@@ -145,8 +129,8 @@ try {
 
   $stamp = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
   Log "downloading current data from the site"
-  $previousText = $null
-  try { $previousText = Download-Text "${SiteBase}global-products.json?v=$stamp" } catch { Log "global-products.json unavailable: $($_.Exception.Message)" }
+  $coverageText = $null
+  try { $coverageText = Download-Text "${SiteBase}global-coverage.json?v=$stamp" } catch { Log "global-coverage.json unavailable: $($_.Exception.Message)" }
   $japanText = $null
   foreach ($name in @("japan-index.json", "products.json")) {
     try { $japanText = Download-Text "${SiteBase}${name}?v=$stamp"; break } catch { Log "$name unavailable: $($_.Exception.Message)" }
@@ -194,7 +178,7 @@ try {
   if (-not $ready) { throw "the MANGO page did not show products (blocked or not loaded)" }
   Log "page ready"
 
-  Eval-Js "window.__ctxSrc = { previous: $(if ($previousText) { $previousText } else { 'null' }), japan: $japanText }; true" 120000 | Out-Null
+  Eval-Js "window.__ctxSrc = { coverage: $(if ($coverageText) { $coverageText } else { 'null' }), japan: $japanText }; true" 120000 | Out-Null
   $stubOk = Eval-Js $StubJs
   if ($stubOk -ne $true) { throw "could not install the opener stub" }
 

@@ -69,9 +69,12 @@ GitHubリポジトリにこのフォルダーをPushし、リポジトリの `Se
   → GitHub Actions(build-global.js が日本商品と照合) → public/global-products.json
 ```
 
+- 照合は「品番+色」ごとに行います。日本側の一覧(`public/japan-index.json`)では、「関連付け」タブで1点にまとめている色違いも、`variant` の印を付けて残しています。
+- 1回の収集で送れるのは約650色までなので、`data/global-raw.json`(最新の1回分)を `data/global-store.json` に足してためます(`scripts/global-store.js`)。45日間見つからなかった色は外れます。`public/global-coverage.json` は収集済みの色の一覧で、次の収集はこれを見て、まだ見ていない色・古い色から順に集めます。
+- 確認済は品番ごとに1件の記録で、同じ品番の色違いは、関連商品の印に色を混ぜて区別します(代表の色は従来の印のまま)。
 - 中継サーバー(`apps-script/Code.gs`)だけがGitHubの書き込みトークンを持ちます。ページにトークンは含まれません。受け取ったデータは項目ごとに検証し(URLは `shop.mango.com`、画像は `*.mango.com` のみなど)、10分以内の再送信や、前回の半分未満の商品数は受け付けません。
 - 毎朝4:00のActionsも、保存済みの `data/global-raw.json` を最新の日本商品で照合し直します。日本側に新しく出た商品のリンクは、収集しなくても毎日反映されます。
-- 誤ったデータが入った場合は、`data/global-raw.json` のコミットを元に戻してください。
+- 誤ったデータが入った場合は、`data/global-raw.json` と `data/global-store.json` のコミットを元に戻してください。
 
 ### 毎日の自動収集(会社のPC)
 

@@ -34,7 +34,7 @@
   ];
   if (DAILY) SOURCES.push(...CATEGORY_SOURCES);
   const MAX_PRODUCTS = DAILY ? 240 : 150;
-  const HARD_CAP = DAILY ? 650 : 290;
+  const HARD_CAP = DAILY ? 650 : 420;
   const SHOP = "https://shop.mango.com";
   const DELAY_MS = 400;
   const API = "https://online-orchestrator.mango.com/v4/products?channelId=shop&countryIso=GB&languageIso=en&productId=";
@@ -60,8 +60,8 @@
     throw new Error("https://shop.mango.com/gb/en/ のページを開いてから実行してください。");
   }
 
-  // 毎日の収集では、新商品から順に、日本の未関連付け商品をすべて調べる。手動のUPDATEは、これまでどおり控えめにする
-  const JAPAN_EXTRA = DAILY ? 400 : 100;
+  // 1回で送れる件数には上限がある。集めた分はサイト側にたまっていくので、毎回「まだ見ていない色」から順に集める
+  const JAPAN_EXTRA = DAILY ? 640 : 360;
   function requestContext() {
     return new Promise((resolve) => {
       if (!window.opener) { resolve({}); return; }
@@ -78,27 +78,31 @@
   }
   log("表示済みの商品情報を確認しています…");
   const context = await requestContext();
-  const knownByKey = new Map();
-  const knownByCode = new Map();
-  for (const product of context.knownProducts || []) {
-    knownByKey.set(`${product.productNumber}:${product.colorId}`, product);
-    if (!knownByCode.has(product.productNumber)) knownByCode.set(product.productNumber, product);
+  const colorKey = (code, color) => `${code}:${String(color || "").toUpperCase().replace(/^0+(?=.)/, "")}`;
+  const coverage = context.coverage || {};
+  const coveredProducts = coverage.products || {};
+  const coveredMissing = coverage.missing || {};
+  const today = Math.floor(Date.now() / 86400000);
+  const FRESH_DAYS = 7;
+  const RETRY_MISSING_DAYS = 14;
+  const isFresh = (key) => today - (coveredProducts[key] ?? -Infinity) < FRESH_DAYS;
+  const japanItems = new Map();
+  for (const item of context.japanProducts || []) {
+    const brand = String(item.brandItemNumber || "").match(/(\d{8})\s+([A-Za-z0-9]+)/);
+    if (!brand) continue;
+    const key = colorKey(brand[1], brand[2]);
+    if (japanItems.has(key)) continue;
+    japanItems.set(key, {
+      key, code: brand[1], color: brand[2],
+      serial: Number((String(item.productNumber || "").match(/(\d+)$/) || [])[1]) || 0,
+      related: (item.relatedNames || []).length > 0
+    });
   }
-  const knownCandidates = context.knownCandidates || {};
-  const displayedCodes = new Set([
-    ...knownByCode.keys(),
-    ...Object.values(knownCandidates).filter(Boolean).map((candidate) => candidate.baseCode)
-  ]);
+  const japanCodes = new Set([...japanItems.values()].map((item) => item.code));
+  // 日本で扱っていない商品は、照合しても表示できないため調べない(日本の一覧が受け取れなかったときは、しぼらない)
+  const inJapan = (key) => !japanItems.size || japanItems.has(key);
   let reused = 0;
-  const REFRESH_DAYS = 7;
-  const refreshDay = Math.floor(Date.now() / 86400000) % REFRESH_DAYS;
-  const dueToday = (product) => {
-    let hash = 0;
-    for (const character of String(product.productNumber)) hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
-    return hash % REFRESH_DAYS === refreshDay;
-  };
-  let refreshed = 0;
-  log(`表示済み: 商品${knownByKey.size}件 / 候補${Object.keys(knownCandidates).length}件(これらは再取得せず再利用します)`);
+  log(`収集済み: ${Object.keys(coveredProducts).length}色 / 日本の商品: ${japanItems.size}色`);
 
   const TIMEOUT_MS = 20000;
   const nativeFetch = window.fetch.bind(window);
@@ -180,16 +184,21 @@
     };
   }
 
-  async function fetchApiProduct(productNumber, requestedColorId = "") {
-    if (apiBlocked) return null;
-    let data;
-    for (let attempt = 0; attempt < 3 && !data; attempt += 1) {
+  const sameColor = (a, b) => colorKey("", a) === colorKey("", b);
+  const apiData = new Map();
+  // 商品の情報。null は「この商品はグローバルに無い」、undefined は「一時的に取得できなかった」
+  async function fetchApiData(productNumber) {
+    if (apiData.has(productNumber)) return apiData.get(productNumber);
+    if (apiBlocked) return undefined;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
       try {
         const response = await timed(`${API}${productNumber}`);
         await sleep(DELAY_MS);
-        if (!response.ok) return null;
-        data = await response.json();
+        if (response.status === 403 || response.status === 429 || response.status >= 500) throw new Error(`HTTP ${response.status}`);
+        const data = response.ok ? await response.json() : null;
         apiFailureStreak = 0;
+        apiData.set(productNumber, data);
+        return data;
       } catch (error) {
         apiFailureStreak += 1;
         if (apiFailureStreak >= 10) {
@@ -200,8 +209,15 @@
         await sleep(1500 * (attempt + 1));
       }
     }
-    if (!data) return undefined;
-    const color = data.colors?.find((entry) => String(entry.id) === String(requestedColorId)) || data.colors?.[0];
+    return undefined;
+  }
+
+  // 色を指定したときは、その色が無ければ null を返す(別の色で代用しない)
+  async function fetchApiProduct(productNumber, requestedColorId = "") {
+    const data = await fetchApiData(productNumber);
+    if (!data) return data;
+    const color = requestedColorId ? data.colors?.find((entry) => sameColor(entry.id, requestedColorId)) : data.colors?.[0];
+    if (requestedColorId && !color) return null;
     const colorId = color?.id || "99";
     const imagePath = Object.values(color?.looks?.["00"]?.images || {}).find((entry) => entry?.img)?.img;
     const productPath = String(data.url || "").replace(/\/$/, "");
@@ -312,10 +328,12 @@
   }
 
   const products = [];
-  const byBaseCode = new Set();
+  const byKey = new Set();
   const addProduct = (product) => {
-    if (!product || !product.baseCode || byBaseCode.has(product.baseCode)) return;
-    byBaseCode.add(product.baseCode);
+    if (!product || !product.baseCode || products.length >= HARD_CAP) return;
+    const key = colorKey(product.baseCode, product.colorId);
+    if (byKey.has(key)) return;
+    byKey.add(key);
     products.push(product);
   };
 
@@ -335,9 +353,8 @@
     try {
       const urlCode = [...url.matchAll(/\/(\d{8})\b/g)].at(-1)?.[1] || "";
       const urlColor = url.match(/\/\d{8}\/([A-Za-z0-9]{1,4})(?:\/|$)/)?.[1] || "";
-      const known = knownByKey.get(`${urlCode}:${urlColor}`);
-      if (known && !dueToday(known)) {
-        addProduct(known);
+      const key = colorKey(urlCode, urlColor);
+      if (urlCode && urlColor && (isFresh(key) || !inJapan(key))) {
         reused += 1;
       } else {
         const product = parseProduct(url, await fetchText(url));
@@ -354,8 +371,8 @@
   if (blocked) throw blocked;
 
   const newIds = [...new Set([...apiIds, ...pages.filter((page) => page.newArrivals).flatMap((page) => extractProductIds(page.html))])]
-    .filter((productId) => !byBaseCode.has(productId))
-    .filter((productId) => { const known = knownByCode.get(productId); if (known && !dueToday(known)) { addProduct(known); reused += 1; } return !known || dueToday(known); })
+    .filter((productId) => !japanItems.size || japanCodes.has(productId))
+    .filter((productId) => ![...byKey].some((key) => key.startsWith(`${productId}:`)) && !Object.keys(coveredProducts).some((key) => key.startsWith(`${productId}:`)))
     .slice(0, Math.max(0, MAX_PRODUCTS - products.length));
   log(`[2/4] 新着商品 ${newIds.length} 件を追加で読み込みます`);
   done = 0;
@@ -376,35 +393,24 @@
   });
   if (blocked) throw blocked;
 
-  const dueKnown = [...knownByKey.values()].filter((product) => dueToday(product) && !byBaseCode.has(product.baseCode));
-  log(`[2.5/4] 取得済みの商品のうち、今日が取り直しの日の ${dueKnown.length} 件を、商品ページから取り直します`);
-  await pool(dueKnown, 3, async (known) => {
-    if (blocked) return;
-    if (pastSoft()) { addProduct(known); cutShort = true; return; }
-    try {
-      const fresh = parseProduct(known.url, await fetchText(known.url));
-      addProduct(fresh || known);
-      if (fresh) refreshed += 1;
-    } catch (error) {
-      addProduct(known);
-      if (error.message.includes("アクセス制限")) blocked = error;
-    }
-  });
-  if (blocked) throw blocked;
-
-  const japanTargets = (context.japanTargets || [])
-    .filter((target) => !byBaseCode.has(target.code) && !displayedCodes.has(target.code))
-    .map((target) => ({ target, order: 0 }))
-    .sort((a, b) => a.order - b.order)
-    .map((entry) => entry.target)
-    .slice(0, DAILY ? 900 : JAPAN_EXTRA * 2);
-  log(`[3/4] 日本の未関連付け商品 ${japanTargets.length} 件からグローバルの商品を探します(最大 ${JAPAN_EXTRA} 件)`);
+  // 日本の商品を色ごとに調べる。まだ見ていない色を新商品から順に、そのあとは前回から日がたっている順
+  const japanTargets = [...japanItems.values()]
+    .filter((item) => !item.related && !byKey.has(item.key))
+    .filter((item) => !(item.key in coveredMissing) || today - coveredMissing[item.key] >= RETRY_MISSING_DAYS)
+    .map((item) => ({ ...item, day: coveredProducts[item.key] ?? 0 }))
+    .sort((a, b) => a.day - b.day || b.serial - a.serial)
+    .slice(0, DAILY ? 1500 : 700);
+  const unseen = japanTargets.filter((item) => !item.day).length;
+  log(`[3/4] 日本の未関連付け商品 ${japanTargets.length} 色(未収集 ${unseen})からグローバルの商品を探します(最大 ${JAPAN_EXTRA} 件)`);
+  const candidates = {};
   let japanAdded = 0;
+  let notFound = 0;
   done = 0;
   await pool(japanTargets, 3, async (target) => {
     if (blocked || japanAdded >= JAPAN_EXTRA || products.length >= HARD_CAP) return;
     if (pastSoft()) { cutShort = true; return; }
-    const apiProduct = await fetchApiProduct(target.code, String(target.color).padStart(2, "0"));
+    const color = String(target.color).padStart(2, "0");
+    const apiProduct = await fetchApiProduct(target.code, color);
     if (apiProduct) {
       try {
         const before = products.length;
@@ -414,6 +420,10 @@
         skipped += 1;
         if (error.message.includes("アクセス制限")) blocked = error;
       }
+    } else if (apiProduct === null) {
+      // 「グローバルに無い色」と記録して、毎日調べ直さないようにする
+      candidates[`${target.code}:${color}`] = null;
+      notFound += 1;
     }
     done += 1;
     if (done % 10 === 0 || done === japanTargets.length) log(`[3/4] 日本商品から ${done}/${japanTargets.length} (追加 ${japanAdded}件)`);
@@ -424,26 +434,30 @@
   for (const product of products) {
     for (const related of product.relatedProductNumbers) relatedEntries.set(`${related.productNumber}:${related.colorId}`, related);
   }
-  const relatedList = [...relatedEntries.entries()].slice(0, 800);
+  // 前回までに見つかっていて、まだ情報を取れていない関連候補も調べる
+  for (const key of coverage.wanted || []) {
+    const [productNumber, colorId] = key.split(":");
+    relatedEntries.set(key, { productNumber, colorId });
+  }
+  const relatedList = [...relatedEntries.entries()]
+    .filter(([, related]) => {
+      const key = colorKey(related.productNumber, related.colorId);
+      return inJapan(key) && !byKey.has(key) && !(key in coveredProducts);
+    })
+    .slice(0, 800);
   log(`[4/4] 関連候補 ${relatedList.length} 件を調べます`);
-  const candidates = {};
   done = 0;
   await pool(relatedList, 3, async ([key, related]) => {
-    if (knownCandidates[key]) {
-      candidates[key] = knownCandidates[key];
-      reused += 1;
-    } else {
-      if (pastHard()) { cutShort = true; done += 1; return; }
-      const candidate = await fetchApiProduct(related.productNumber, related.colorId);
-      if (candidate !== undefined) candidates[key] = candidate;
-    }
+    if (pastHard()) { cutShort = true; done += 1; return; }
+    const candidate = await fetchApiProduct(related.productNumber, related.colorId);
+    if (candidate !== undefined) candidates[key] = candidate;
     done += 1;
     if (done % 10 === 0 || done === relatedList.length) log(`[4/4] 関連候補 ${done}/${relatedList.length}`);
   });
 
   const raw = { collectedAt: new Date().toISOString(), products, candidates };
   window.__mangoRaw = raw;
-  const summary = `商品 ${products.length} 件(取得できず ${skipped} 件) / 関連候補 ${Object.values(candidates).filter(Boolean).length} 件 / 表示済みの再利用 ${reused} 件 / 取り直し ${refreshed} 件${cutShort ? " / 時間切れのため、途中まで" : ""}`;
+  const summary = `商品 ${products.length} 件(取得できず ${skipped} 件) / 関連候補 ${Object.values(candidates).filter(Boolean).length} 件 / グローバルに無い色 ${notFound} 件 / 収集済みなどで省略 ${reused} 件${cutShort ? " / 時間切れのため、途中まで" : ""}`;
   log(`収集終了: ${summary}`);
   document.title = `【収集完了】${document.title}`;
   banner.style.background = "#1f7a3a";

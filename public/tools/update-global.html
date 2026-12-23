@@ -51,7 +51,7 @@
         output = GlobalMatch.buildGlobalResult(raw, japan.products);
         const warning = japan.source.includes("japan-index") ? "" :
           "\n注意: japan-index.json がまだ無いため products.json で照合しています。一部の関連付けが漏れる可能性があります(次回のクロール後に再実行してください)。";
-        result.textContent = `収集日時: ${raw.collectedAt}\nグローバル商品: ${output.products.length} 件\n日本商品との関連付け: ${output.matches.length} 件${warning}`;
+        result.textContent = `収集日時: ${raw.collectedAt}\nグローバル商品: ${output.productCount} 件\n日本商品との関連付け: ${output.matches.length} 件${warning}`;
         download.hidden = false;
       } catch (error) {
         result.className = "error";
