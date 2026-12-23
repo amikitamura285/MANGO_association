@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:02:33.816Z",
+  "updatedAt": "2026-12-23T04:20:27.261Z",
   "productCount": 2480,
   "matches": [
     {
@@ -1726,31 +1726,6 @@
     },
     {
       "main": {
-        "name": "Lace-detail skort - Women",
-        "image": "https://media.mango.com/is/image/punto/47082939-99-002?wid=1024",
-        "productNumber": "47082939",
-        "baseCode": "47082939",
-        "globalCode": "47082939",
-        "colorId": "99",
-        "url": "https://shop.mango.com/gb/en/p/women/skirts/short/lace-detail-skort/47082939/99/00",
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044469/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "100% wool round-neck sweater",
-          "image": "https://media.mango.com/is/image/punto/47011368-96-900?wid=1024",
-          "productNumber": "47011368",
-          "baseCode": "47011368",
-          "globalCode": "47011368",
-          "colorId": "96",
-          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/100-wool-round-neck-sweater/47011368/96/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044071/"
-        }
-      ],
-      "baseCode": "47082939"
-    },
-    {
-      "main": {
         "name": "Straight lyocell trousers",
         "image": "https://media.mango.com/is/image/punto/47051425-78-002?wid=1024",
         "productNumber": "47051425",
@@ -1937,16 +1912,6 @@
           "colorId": "32",
           "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/plus-sizes/round-neck-knitted-sweater/47011366/32/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044062/"
-        },
-        {
-          "name": "High-waist suits trousers",
-          "image": "https://media.mango.com/is/image/punto/47091456-99-900?wid=1024",
-          "productNumber": "47091456",
-          "baseCode": "47091456",
-          "globalCode": "47091456",
-          "colorId": "99",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/plus-sizes/high-waist-suits-trousers/47091456/99/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044018/"
         },
         {
           "name": "Leather penny loafers",
@@ -2163,41 +2128,6 @@
         }
       ],
       "baseCode": "47051532"
-    },
-    {
-      "main": {
-        "name": "V-neck knit sweater",
-        "image": "https://media.mango.com/is/image/punto/47001473-55-002?wid=1024",
-        "productNumber": "47001473",
-        "baseCode": "47001473",
-        "globalCode": "47001473",
-        "colorId": "55",
-        "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/v-neck-knit-sweater/47001473/55/00",
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044449/"
-      },
-      "relatedGlobal": [
-        {
-          "name": "Manteco wool coat with belt",
-          "image": "https://media.mango.com/is/image/punto/37038641-30-900?wid=1024",
-          "productNumber": "37038641",
-          "baseCode": "37038641",
-          "globalCode": "37038641",
-          "colorId": "30",
-          "url": "https://shop.mango.com/gb/en/p/women/coats/coats/manteco-wool-coat-with-belt/37038641/30/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043841/"
-        },
-        {
-          "name": "High-waisted flared trousers",
-          "image": "https://media.mango.com/is/image/punto/37034474-37-900?wid=1024",
-          "productNumber": "37034474",
-          "baseCode": "37034474",
-          "globalCode": "37034474",
-          "colorId": "37",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/casual/high-waisted-flared-trousers/37034474/37/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043104/"
-        }
-      ],
-      "baseCode": "47001473"
     },
     {
       "main": {
@@ -2649,6 +2579,16 @@
           "colorId": "01",
           "url": "https://shop.mango.com/gb/en/p/women/t-shirts/basics/fitted-cotton-t-shirt/47031437/01/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044353/"
+        },
+        {
+          "name": "High-waist suits trousers",
+          "image": "https://media.mango.com/is/image/punto/47091456-99-900?wid=1024",
+          "productNumber": "47091456",
+          "baseCode": "47091456",
+          "globalCode": "47091456",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/plus-sizes/high-waist-suits-trousers/47091456/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044018/"
         }
       ],
       "baseCode": "47091418"
@@ -3053,6 +2993,16 @@
           "colorName": "",
           "url": "https://shop.mango.com/gb/en/p/women/tops/basics/ribbed-cotton-blend-top/37071363/99/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW041534/"
+        },
+        {
+          "name": "100% wool round-neck sweater",
+          "image": "https://media.mango.com/is/image/punto/47011368-96-900?wid=1024",
+          "productNumber": "47011368",
+          "baseCode": "47011368",
+          "globalCode": "47011368",
+          "colorId": "96",
+          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/100-wool-round-neck-sweater/47011368/96/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044071/"
         }
       ],
       "baseCode": "47061425"
@@ -4938,6 +4888,16 @@
         "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW044248/"
       },
       "relatedGlobal": [
+        {
+          "name": "High-waisted flared trousers",
+          "image": "https://media.mango.com/is/image/punto/37034474-37-900?wid=1024",
+          "productNumber": "37034474",
+          "baseCode": "37034474",
+          "globalCode": "37034474",
+          "colorId": "37",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/casual/high-waisted-flared-trousers/37034474/37/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043104/"
+        },
         {
           "name": "Square buckle belt",
           "image": "https://media.mango.com/is/image/punto/47071352-30-900?wid=1024",
@@ -9682,6 +9642,51 @@
         }
       ],
       "baseCode": "37077805"
+    },
+    {
+      "main": {
+        "name": "Manteco wool coat with belt - Women",
+        "image": "https://media.mango.com/is/image/punto/37038641-30-002?wid=1024",
+        "productNumber": "37038641",
+        "baseCode": "37038641",
+        "globalCode": "37038641",
+        "colorId": "30",
+        "url": "https://shop.mango.com/gb/en/p/women/coats/coats/manteco-wool-coat-with-belt/37038641/30/00",
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043841/"
+      },
+      "relatedGlobal": [
+        {
+          "name": "Straight lyocell shirt",
+          "image": "https://media.mango.com/is/image/punto/37024070-30-900?wid=1024",
+          "productNumber": "37024070",
+          "baseCode": "37024070",
+          "globalCode": "37024070",
+          "colorId": "30",
+          "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/straight-lyocell-shirt/37024070/30/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042555/"
+        },
+        {
+          "name": "Fitted houndstooth trousers",
+          "image": "https://media.mango.com/is/image/punto/37027944-09-900?wid=1024",
+          "productNumber": "37027944",
+          "baseCode": "37027944",
+          "globalCode": "37027944",
+          "colorId": "09",
+          "url": "https://shop.mango.com/gb/en/p/women/trousers/skinny/fitted-houndstooth-trousers/37027944/09/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043327/"
+        },
+        {
+          "name": "Stiletto heel shoe",
+          "image": "https://media.mango.com/is/image/punto/37025154-32-900?wid=1024",
+          "productNumber": "37025154",
+          "baseCode": "37025154",
+          "globalCode": "37025154",
+          "colorId": "32",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/stiletto-heel-shoe/37025154/32/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW043250/"
+        }
+      ],
+      "baseCode": "37038641"
     },
     {
       "main": {
@@ -24452,6 +24457,32 @@
     },
     {
       "main": {
+        "name": "Matilda high-rise straight jeans",
+        "image": "https://media.mango.com/is/image/punto/37024121-TO-002?wid=1024",
+        "productNumber": "37024121",
+        "baseCode": "37024121",
+        "globalCode": "37024121",
+        "colorId": "TO",
+        "url": "https://shop.mango.com/gb/en/p/women/jeans/plus-sizes/matilda-high-rise-straight-jeans/37024121/TO/00",
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042578/",
+        "variant": true
+      },
+      "relatedGlobal": [
+        {
+          "name": "V-neck knit sweater",
+          "image": "https://media.mango.com/is/image/punto/37013277-70-900?wid=1024",
+          "productNumber": "37013277",
+          "baseCode": "37013277",
+          "globalCode": "37013277",
+          "colorId": "70",
+          "url": "https://shop.mango.com/gb/en/p/women/sweaters-and-cardigans/sweaters/v-neck-knit-sweater/37013277/70/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042206/"
+        }
+      ],
+      "baseCode": "37024121"
+    },
+    {
+      "main": {
         "name": "Ruched lace top",
         "image": "https://media.mango.com/is/image/punto/37044080-05-002?wid=1024",
         "productNumber": "37044080",
@@ -27094,8 +27125,7 @@
         "globalCode": "37052540",
         "colorId": "56",
         "url": "https://shop.mango.com/gb/en/p/women/bags/shoulder/small-logo-shoulder-bag/37052540/56/00",
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW042269/",
-        "variant": true
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW042269/"
       },
       "relatedGlobal": [
         {
@@ -27646,20 +27676,9 @@
         "globalCode": "37034115",
         "colorId": "TM",
         "url": "https://shop.mango.com/gb/en/p/women/jeans/plus-sizes/matilda-high-rise-straight-jeans/37034115/TM/00",
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042212/",
-        "variant": true
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042212/"
       },
       "relatedGlobal": [
-        {
-          "name": "Kitten heel pointed toe shoe",
-          "image": "https://media.mango.com/is/image/punto/37084429-32-900?wid=1024",
-          "productNumber": "37084429",
-          "baseCode": "37084429",
-          "globalCode": "37084429",
-          "colorId": "32",
-          "url": "https://shop.mango.com/gb/en/p/women/shoes/heeled-shoes/kitten-heel-pointed-toe-shoe/37084429/32/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW042633/"
-        },
         {
           "name": "Faux-leather bucket handbag",
           "image": "https://media.mango.com/is/image/punto/37083316-32-900?wid=1024",
@@ -27669,16 +27688,6 @@
           "colorId": "32",
           "url": "https://shop.mango.com/gb/en/p/women/bags/crossbody/faux-leather-bucket-handbag/37083316/32/00",
           "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW042232/"
-        },
-        {
-          "name": "Twisted hoop earrings",
-          "image": "https://media.mango.com/is/image/punto/37011554-PL-900?wid=1024",
-          "productNumber": "37011554",
-          "baseCode": "37011554",
-          "globalCode": "37011554",
-          "colorId": "PL",
-          "url": "https://shop.mango.com/gb/en/p/women/jewellery/earrings/twisted-hoop-earrings/37011554/PL/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042150/"
         }
       ],
       "baseCode": "37034115"
@@ -28037,26 +28046,41 @@
     {
       "main": {
         "name": "Side ruched dress with tie detail",
+        "image": "https://media.mango.com/is/image/punto/37042526-30-002?wid=1024",
+        "productNumber": "37042526",
+        "baseCode": "37042526",
+        "globalCode": "37042526",
+        "colorId": "30",
+        "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/side-ruched-dress-with-tie-detail/37042526/30/00",
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042156/",
+        "variant": true
+      },
+      "relatedGlobal": [
+        {
+          "name": "Leather strap sandals with metallic detail",
+          "image": "https://media.mango.com/is/image/punto/37001383-99-900?wid=1024",
+          "productNumber": "37001383",
+          "baseCode": "37001383",
+          "globalCode": "37001383",
+          "colorId": "99",
+          "url": "https://shop.mango.com/gb/en/p/women/shoes/leather-shoes/leather-strap-sandals-with-metallic-detail/37001383/99/00",
+          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658BW041895/"
+        }
+      ],
+      "baseCode": "37042526"
+    },
+    {
+      "main": {
+        "name": "Side ruched dress with tie detail",
         "image": "https://media.mango.com/is/image/punto/37042526-52-002?wid=1024",
         "productNumber": "37042526",
         "baseCode": "37042526",
         "globalCode": "37042526",
         "colorId": "52",
         "url": "https://shop.mango.com/gb/en/p/women/dresses-and-jumpsuits/dresses/side-ruched-dress-with-tie-detail/37042526/52/00",
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042155/",
-        "variant": true
+        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW042155/"
       },
       "relatedGlobal": [
-        {
-          "name": "Natural fibre handbag",
-          "image": "https://media.mango.com/is/image/punto/37011330-32-900?wid=1024",
-          "productNumber": "37011330",
-          "baseCode": "37011330",
-          "globalCode": "37011330",
-          "colorId": "32",
-          "url": "https://shop.mango.com/gb/en/p/women/bags/natural-fibre-handbag/37011330/32/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW041958/"
-        },
         {
           "name": "A-line crinkle effect dress",
           "image": "https://media.mango.com/is/image/punto/37001409-99-900?wid=1024",
@@ -28069,63 +28093,6 @@
         }
       ],
       "baseCode": "37042526"
-    },
-    {
-      "main": {
-        "name": "Suede shopper bag",
-        "image": "https://media.mango.com/is/image/punto/37071351-32-052?wid=1024",
-        "productNumber": "37071351",
-        "baseCode": "37071351",
-        "globalCode": "37071351",
-        "colorId": "32",
-        "url": "https://shop.mango.com/gb/en/p/women/bags/leather-bags/suede-shopper-bag/37071351/32/00",
-        "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658AW042151/",
-        "variant": true
-      },
-      "relatedGlobal": [
-        {
-          "name": "Striped shirt with stand-up collar",
-          "image": "https://media.mango.com/is/image/punto/37095874-08-900?wid=1024",
-          "productNumber": "37095874",
-          "baseCode": "37095874",
-          "globalCode": "37095874",
-          "colorId": "08",
-          "url": "https://shop.mango.com/gb/en/p/women/shirts---blouses/long-sleeve/striped-shirt-with-stand-up-collar/37095874/08/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043398/"
-        },
-        {
-          "name": "Straight-fit pleated trousers",
-          "image": "https://media.mango.com/is/image/punto/37024802-06-900?wid=1024",
-          "productNumber": "37024802",
-          "baseCode": "37024802",
-          "globalCode": "37024802",
-          "colorId": "06",
-          "colorName": "",
-          "url": "https://shop.mango.com/gb/en/p/women/trousers/smart/straight-fit-pleated-trousers/37024802/06/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658EW043412/"
-        },
-        {
-          "name": "Flower-design earrings",
-          "image": "https://media.mango.com/is/image/punto/37011406-OR-900?wid=1024",
-          "productNumber": "37011406",
-          "baseCode": "37011406",
-          "globalCode": "37011406",
-          "colorId": "OR",
-          "url": "https://shop.mango.com/gb/en/p/women/jewellery/earrings/flower-design-earrings/37011406/OR/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042131/"
-        },
-        {
-          "name": "Long chain necklace",
-          "image": "https://media.mango.com/is/image/punto/37001438-OR-900?wid=1024",
-          "productNumber": "37001438",
-          "baseCode": "37001438",
-          "globalCode": "37001438",
-          "colorId": "OR",
-          "url": "https://shop.mango.com/gb/en/p/women/jewellery/necklaces/long-chain-necklace/37001438/OR/00",
-          "japanUrl": "https://japan.mango.com/commodity/SPUN0477D/MA1658DW042048/"
-        }
-      ],
-      "baseCode": "37071351"
     },
     {
       "main": {

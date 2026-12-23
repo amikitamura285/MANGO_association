@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:59:48.699Z",
+  "updatedAt": "2026-12-23T04:20:22.037Z",
   "products": [
     {
       "name": "ロングワンピース .-- MILA （ホワイト）",
@@ -6632,7 +6632,9 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "REGU",
-      "relatedNames": []
+      "relatedNames": [
+        "パンツ .-- IGUANA （ブラック）"
+      ]
     },
     {
       "name": "コート .-- OSAKA （ブラウン）",
@@ -6943,7 +6945,11 @@
       "brandCode": "MA1658",
       "brandName": "MANGO",
       "englishKey": "BOXY",
-      "relatedNames": []
+      "relatedNames": [
+        "レザーローファー .-- CORI （ブラック）",
+        "パンツ .-- TABLE （カーキ）",
+        "コート .-- JIL （ブラウン）"
+      ]
     },
     {
       "name": "ジーンズ .-- JOLENEP （ブラウン）",
@@ -9429,5 +9435,5 @@
     "MA1658BW043098",
     "MA1658EW040319"
   ],
-  "scanned": 4362
+  "scanned": 4373
 }
